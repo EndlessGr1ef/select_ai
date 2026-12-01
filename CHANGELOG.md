@@ -4,6 +4,18 @@ Notable user-facing changes to Select AI are recorded here. For installation pac
 
 这里记录解语面向用户的重要更新。安装包与完整发布说明请前往 [GitHub Releases](https://github.com/EndlessGr1ef/select_ai/releases) 查看。
 
+## [v0.23.0] - 2026-11-28
+
+### Added / 新增
+
+- Explained text keeps an underline on the page: click it to bring back the earlier answer without waiting for the model again. / 划词解释过的内容会在网页上留下下划线，点一下就能回看之前的解释，不用再等 AI 重新回答。
+- New models: GPT-6.2, Claude Fable 5.2 and the Gemini 4 family, selectable in settings. / 新增 GPT-6.2、Claude Fable 5.2、Gemini 4 等新模型，可在设置页自行切换。
+- A RedNote community group is now available in settings. / 设置页新增小红书交流群。
+
+### Fixed / 修复
+
+- Full-page translation fixes: long paragraphs translate paragraph by paragraph, row labels line up, and narrow containers no longer collapse. / 整页翻译修复：长段落按自然段分别翻译，导航行标签不再错位，窄容器不再被压成竖条。
+
 ## [v0.22.2] - 2026-10-26
 
 ### Added / 新增
