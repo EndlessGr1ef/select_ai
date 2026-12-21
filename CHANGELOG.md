@@ -4,6 +4,25 @@ Notable user-facing changes to Select AI are recorded here. For installation pac
 
 这里记录解语面向用户的重要更新。安装包与完整发布说明请前往 [GitHub Releases](https://github.com/EndlessGr1ef/select_ai/releases) 查看。
 
+## [v0.24.0] - 2026-12-20
+
+### Added / 新增
+
+- Settings rebuilt: feedback, help, translation, basic settings, voice, image recognition and experimental pages share one new layout, easier to scan and operate. / 设置页全面改版：反馈、帮助、翻译、基础设置、朗读、识图与实验性功能页统一新的视觉与布局，反馈和帮助更易浏览。
+- Full-page translation covers YouTube comments: comment bodies are translated with the page, including newly loaded ones, while author names and timestamps stay as-is. / 整页翻译支持 YouTube 评论区：评论正文随页面一起翻译，滚动加载的新评论也会自动跟上，作者名与时间保持原文。
+- Model lineup updated: GLM-5.4, MiniMax-M4 / M4-Highspeed, Gemini Helium and Gemini 4 Neon are selectable; Kimi now defaults to kimi-k3.1-pro. / 模型阵容更新：新增 GLM-5.4、MiniMax-M4 / M4-Highspeed、Gemini Helium、Gemini 4 Neon；Kimi 默认切换为 kimi-k3.1-pro。
+- Output language adds Spanish, French, German, Portuguese (Brazil), Russian and Arabic; choosing them leaves the interface language unchanged. / 输出语言新增西班牙语、法语、德语、葡萄牙语（巴西）、俄语、阿拉伯语；选择这些语言时界面语言保持不变。
+- Output language now uses a grouped picker, with interface-linked languages listed separately from output-only languages. / 输出语言改为分组选择：与界面联动的语言和仅输出语言分开列出。
+
+### Changed / 改进
+
+- DeepSeek V4.1 Flash display name now shows the 1214 revision. / DeepSeek V4.1 Flash 的显示名版本标注更新为 1214。
+
+### Fixed / 修复
+
+- Full-page translation no longer re-translates the extension’s own AI subtitles, status toast and control buttons. / 整页翻译不再重复翻译扩展自己注入页面的 AI 字幕、状态提示与控制按钮。
+- YouTube bilingual subtitles: captions no longer stall or fail to load while the player is not ready or an ad is playing, and failed loads retry automatically. / YouTube 双语字幕修复：播放器未就绪或播放广告时不再卡住或加载失败，失败后会自动重试。
+
 ## [v0.23.0] - 2026-11-28
 
 ### Added / 新增
