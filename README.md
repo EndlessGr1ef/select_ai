@@ -1,22 +1,157 @@
-<h1><img src="logo.svg" width="32" height="32" alt="logo" style="vertical-align: middle;"> Select AI</h1>
-
-[![Chrome Web Store](https://img.shields.io/badge/Chrome-Web_Store-green?style=flat&logo=google-chrome)](https://chromewebstore.google.com/detail/select-ai-ai%E5%88%92%E8%AF%8D%E8%A7%A3%E9%87%8A/ehcjdmkcnjniaofflhghckpgmjmbgkjh) [![Edge Add-ons](https://img.shields.io/badge/Edge-Add--ons-blue?style=flat&logo=microsoftedge)](https://microsoftedge.microsoft.com/addons/detail/select-ai-explain-tra/ihmkejknobkglabjodamfigdhafohcde) [![Firefox Add-ons](https://img.shields.io/badge/Firefox-Add--ons-orange?style=flat&logo=firefox)](https://addons.mozilla.org/en-US/firefox/addon/select-ai-explain-translate/) [![Website](https://img.shields.io/badge/Website-select--ai.cn-blue?style=flat)](https://select-ai.cn) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript) [![Version](https://img.shields.io/badge/version-v0.24.0-8338ec?style=flat)](./CHANGELOG.md) [![Changelog](https://img.shields.io/badge/Changelog-view-orange?style=flat)](./CHANGELOG.md) [![中文 README](https://img.shields.io/badge/中文-README-gray?style=flat)](./README.zh-CN.md)
+<h1 align="center">
+  <img src="./logo.svg" width="40" height="40" alt="Jieyu logo" />
+  Jieyu (解语)
+</h1>
 
 <p align="center">
-  <img src="./assets/homepage-demo-hero.png" alt="Select AI demo" width="100%" />
+  <strong>Select it. Understand it in context.</strong><br/>
+  Explain what stopped you on a webpage, in a video subtitle, or inside an image — not just an isolated dictionary entry.
 </p>
 
+<p align="center">
+  <a href="https://chromewebstore.google.com/detail/select-ai-%C2%B7-ai-powered-te/gpcblkadkhgkojljemcaiboceghpjcgi"><img src="https://img.shields.io/badge/Chrome-Web_Store-db2777?style=flat-square&logo=google-chrome&logoColor=white" alt="Chrome Web Store" /></a>
+  <a href="https://microsoftedge.microsoft.com/addons/detail/select-ai-explain-tra/ihmkejknobkglabjodamfigdhafohcde"><img src="https://img.shields.io/badge/Edge-Add--ons-1a1718?style=flat-square&logo=microsoftedge&logoColor=white" alt="Edge Add-ons" /></a>
+  <a href="https://addons.mozilla.org/en-US/firefox/addon/select-ai-explain-translate/"><img src="https://img.shields.io/badge/Firefox-Add--ons-1a1718?style=flat-square&logo=firefox&logoColor=white" alt="Firefox Add-ons" /></a>
+  <a href="https://select-ai.cn"><img src="https://img.shields.io/badge/Website-select--ai.cn-1a1718?style=flat-square&logo=google-chrome&logoColor=white" alt="Website select-ai.cn" /></a>
+  <a href="./CHANGELOG.md"><img src="https://img.shields.io/badge/version-v0.24.0-db2777?style=flat-square" alt="Version v0.24.0" /></a>
+</p>
 
 <p align="center">
-  <strong>💛 Support the project</strong><br/>
-  <sub>Solo indie project, no ads. Scan to join the community group, or buy me a cola if it helped you.</sub>
+  <a href="https://chromewebstore.google.com/detail/select-ai-%C2%B7-ai-powered-te/gpcblkadkhgkojljemcaiboceghpjcgi"><strong>Install for Chrome</strong></a> ·
+  <a href="https://microsoftedge.microsoft.com/addons/detail/select-ai-explain-tra/ihmkejknobkglabjodamfigdhafohcde">Edge</a> ·
+  <a href="https://addons.mozilla.org/en-US/firefox/addon/select-ai-explain-translate/">Firefox</a> ·
+  <a href="https://select-ai.cn/install">Install guide</a> ·
+  <a href="https://github.com/EndlessGr1ef/select_ai/releases/latest">Manual package</a>
+  <br/>
+  <sub><a href="./README.zh-CN.md">简体中文</a> · English</sub>
+</p>
+
+<p align="center">
+  <img src="./assets/demo/selection-explain.webp" alt="Jieyu selection explanation with structured context-aware sections" width="100%" />
+</p>
+
+<p align="center">
+  <sub>Selection explanation: reads the surrounding context first, then explains the selected text in sections that fit the scene. Explained text keeps a mark you can click to reopen the answer.</sub>
+</p>
+
+## Why Jieyu
+
+- **Context-aware explanation, not mechanical translation.** Select a phrase, heading, code snippet, or sentence. Jieyu reads the nearby page content, identifies the scene, and explains what it means in that passage with a matching structure. Explained text keeps a mark — click it to reopen the answer without waiting for the model again.
+- **Restrained and ready out of the box.** Built-in free AI works after install with no signup or API key; bring your own provider if you prefer. v0.24.0 rebuilt the settings page so model access, language, selection, and voice settings live in one clean place.
+- **One extension across reading scenarios.** Selection explanations, full-page Bilingual / Replace translation (v0.24.0 also covers YouTube comment bodies), YouTube bilingual subtitles, Japanese kana ruby, and image / screenshot understanding all happen on the page you are already reading.
+- **A fuller set of output languages.** 11 output languages in total. v0.24.0 adds Spanish, French, German, Portuguese (Brazil), Russian, and Arabic, with a grouped picker that separates interface-linked languages from output-only languages.
+
+## In Action
+
+<table align="center">
+  <tr>
+    <td align="center" width="50%">
+      <img src="./assets/demo/translation-bilingual.webp" alt="Full-page bilingual translation" width="100%" /><br/>
+      <sub><strong>Full-page translation</strong>: Bilingual keeps source and translation together; Replace swaps the source. Token-aware chunking handles long content, and v0.24.0 also translates YouTube comment bodies.</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="./assets/demo/youtube-subtitles.webp" alt="YouTube bilingual subtitles" width="100%" /><br/>
+      <sub><strong>YouTube bilingual subtitles</strong>: Reuses the video's existing caption track and follows playback; retries automatically while the player is not ready or an ad is playing.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="./assets/demo/image-recognition.webp" alt="Image understanding" width="100%" /><br/>
+      <sub><strong>Image understanding</strong>: Right-click an image or select a screenshot region to understand charts, UIs, error messages, and text inside images.</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="./assets/demo/japanese-kana.webp" alt="Japanese kana ruby" width="100%" /><br/>
+      <sub><strong>Japanese kana ruby</strong>: Adds kana readings above kanji when you select Japanese text, alongside the context explanation.</sub>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <sub>More details: <a href="https://select-ai.cn/features">Features</a> · <a href="https://select-ai.cn/help">Guide</a> · <a href="https://select-ai.cn/features/video-subtitles">Video subtitle scope</a></sub>
+</p>
+
+## Settings & Models
+
+<p align="center">
+  <img src="./assets/demo/settings-models.webp" alt="The rebuilt v0.24.0 settings page with model provider picker" width="100%" />
+</p>
+
+<p align="center">
+  <sub>The rebuilt v0.24.0 settings page: model access, language, selection, and voice settings in one place. Built-in free AI needs no key; switch to your own provider whenever you like.</sub>
+</p>
+
+**Built-in free AI** (Jieyu, ready out of the box)
+
+| Provider | Default model | Other selectable models |
+|:--|:--|:--|
+| Jieyu | DeepSeek V4.1 Flash | DeepSeek V4 Flash |
+
+**Bring your own API key** (providers below; `new` marks models or defaults added or updated in v0.24.0; the settings page has the full list)
+
+| Provider | Default model | Other selectable models (current generation) |
+|:--|:--|:--|
+| DeepSeek | DeepSeek V4.1 Flash (1214) `updated` | DeepSeek V4 Pro |
+| OpenAI | GPT-6 Luna | GPT-6.2 Astra / Sol, GPT-6.1 Sol / Terra, GPT-5.6, GPT-5.5, GPT-5.3 Codex |
+| Anthropic | Claude Haiku 5.5 | Claude Fable 5.2 / 5.1, Claude Opus 5.5, Claude Sonnet 5.5 |
+| MiniMax | MiniMax M3.1-Flash | MiniMax M4-Highspeed `new`, MiniMax M4 `new`, MiniMax M3 |
+| Gemini | Gemini 3.8 Flash | Gemini 4 Carbon, Gemini 4 Neon `new`, Gemini Helium `new`, Gemini 4 Hydrogen, Gemini 3.6 Flash, and more |
+| Z.ai | GLM-5.3-Flash | GLM-5.4 `new`, GLM-5.3, GLM-5.2, GLM-5.1, GLM-5, GLM-4.7-Flash |
+| Kimi | Kimi K3.1 Pro `new default` | Kimi K3.1 Pro Highspeed, Kimi K3, Kimi K2.7 Code / Highspeed, Kimi K2.6 |
+| MiMo | MiMo V2.6 Flash | MiMo V2.6 Pro Ultraspeed, MiMo V2.6 Pro |
+| Custom | User-defined | OpenAI / Anthropic-compatible endpoints |
+
+## Languages
+
+**Interface-linked languages (5)**: Simplified Chinese, Traditional Chinese, English, Japanese, Korean
+
+**Output-only languages (6, new in v0.24.0)**: Spanish, French, German, Portuguese (Brazil), Russian, Arabic
+
+Output languages use a grouped picker in settings. Choosing an output-only language leaves the interface language unchanged.
+
+## Install & Honest Boundaries
+
+### Install
+
+- Direct install: [Chrome Web Store](https://chromewebstore.google.com/detail/select-ai-%C2%B7-ai-powered-te/gpcblkadkhgkojljemcaiboceghpjcgi) · [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/select-ai-explain-tra/ihmkejknobkglabjodamfigdhafohcde) · [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/select-ai-explain-translate/)
+- Manual install: download `select-ai.zip` from the [latest Release](https://github.com/EndlessGr1ef/select_ai/releases/latest), unzip it, then open `chrome://extensions` (or `edge://extensions`), enable Developer mode, and load the unpacked extension. On Firefox, load it temporarily from `about:debugging#/runtime/this-firefox`.
+- Install guide: [select-ai.cn/install](https://select-ai.cn/install)
+
+### Honest boundaries
+
+- **Video bilingual subtitles only reuse a video's existing caption track** (author-uploaded or platform-generated). There is no speech recognition or transcription; videos without a usable caption track do not get generated subtitles.
+- When the caption source language already matches the output language, the native subtitles are kept and not translated again.
+- Local PDF / EPUB document translation is not supported.
+- Built-in free AI has a daily limit. You can also add your own API key and pay the provider you choose. With your own key, requests go directly to that provider and the key stays in local browser storage.
+- With built-in free AI, selected text is processed through Jieyu's backend. See the [Privacy Policy](./PRIVACY_POLICY.md) for details.
+
+### More capabilities
+
+Thinking mode, text-to-speech, custom prompts (per-site rules), automatic site translation, and keyboard shortcuts: `Ctrl+E` explain, `Ctrl+T` translate, `Ctrl+S` screenshot recognition, `Ctrl+M` toggle Bilingual / Replace, `Esc` close the explanation panel. On macOS these map to `⌘ Command` and can be changed on the browser's extension shortcuts page.
+
+## Reading & Community
+
+- Website: [select-ai.cn](https://select-ai.cn)
+- Features: [select-ai.cn/features](https://select-ai.cn/features)
+- Guide: [select-ai.cn/help](https://select-ai.cn/help)
+- Changelog: [CHANGELOG.md](./CHANGELOG.md) · [select-ai.cn/changelog](https://select-ai.cn/changelog)
+- Articles: [Immersive Translate vs. Jieyu: full-page translation and context-aware AI explanations compared](https://select-ai.cn/articles/immersive-translate-vs-ai-context-explanation) · [AI translation extensions vs. Google Translate: why a pure-AI approach](https://select-ai.cn/articles/why-llm-for-translation) · [Read while you understand](https://select-ai.cn/articles/about)
+- Feedback: [GitHub Issues](https://github.com/EndlessGr1ef/select_ai/issues)
+- Demo video: [Bilibili](https://www.bilibili.com/video/BV1hcM26qEr2/)
+
+<p align="center">
+  <strong>Community & support</strong><br/>
+  <sub>A solo indie project with no ads. Scan to join a community group, or buy me a cola if it helped you.</sub>
 </p>
 
 <table align="center">
   <tr>
     <td align="center" valign="top">
-      <img src="https://select-ai.cn/images/wechat-group-code.png" alt="Select AI community group QR code" width="180" /><br/>
-      <sub>Community group</sub>
+      <img src="./assets/wechat-group-code.png" alt="Jieyu WeChat community group QR code" width="180" /><br/>
+      <sub>WeChat group</sub>
+    </td>
+    <td align="center" valign="top">
+      <img src="./assets/xiaohongshu-group-code.png" alt="Jieyu Xiaohongshu community group QR code" width="180" /><br/>
+      <sub>Xiaohongshu group</sub>
     </td>
     <td align="center" valign="top">
       <img src="./assets/wechat-reward-code.png" alt="WeChat reward code" width="180" /><br/>
@@ -25,222 +160,15 @@
   </tr>
 </table>
 
----
+## Star History
 
 <p align="center">
-  <img src="./assets/hero-select-explain.png" alt="Select AI explaining selected text" width="90%">
+  <a href="https://star-history.com/#EndlessGr1ef/select_ai&Date">
+    <img src="https://api.star-history.com/svg?repos=EndlessGr1ef/select_ai&type=Date" alt="Star History Chart" width="80%" />
+  </a>
 </p>
 
 <p align="center">
-  <img src="./assets/demo.gif" alt="Select AI demo" width="90%">
+  Built and maintained by <a href="https://github.com/EndlessGr1ef">EndlessGr1ef</a>.<br/>
+  If Jieyu saved you a tab switch, a star is appreciated.
 </p>
-
-## 🎯 Select Any Text. Get It Explained.
-
-> **Select text, AI understands context, gives you the answer.**
-
-Reading in a foreign language and hit an unfamiliar word? The usual routine — copy, switch apps, paste, wait — breaks your flow and often gives you an isolated definition that doesn't fit the sentence.
-
-**Select AI is not just another dictionary.** It's an AI understanding layer that lives inside the webpage. Select any text, click the floating button, and get a context-aware explanation right where you are reading — no tab switching, no interruption.
-
-No signup. No API key required. Install and go.
-
----
-
-## ✨ What It Does
-
-### 1. Context-Aware Selection Explainer
-
-Select text on any webpage. Select AI analyzes surrounding context and tells you what it means — not just a translation, but an explanation that fits the context.
-
-<p align="center">
-  <img src="./assets/feature-explain.png" alt="Context-aware explanation" width="80%">
-</p>
-
-- Detects whether you selected a term, title, code snippet, or plain sentence
-- Weighs context for more accurate results
-- Streams the answer word by word in real time
-
-### 2. Bilingual Translation
-
-Translate long articles without truncation. Original and translated text are shown side by side.
-
-<p align="center">
-  <img src="./assets/feature-translation.png" alt="Bilingual translation" width="80%">
-</p>
-
-- Token-aware chunking handles long content
-- Translation and explanation can use different AI models
-- Output language is customizable
-
-### 3. YouTube Bilingual Subtitles
-
-One-click AI dual subtitles for YouTube videos. Reuses the video's existing captions and overlays a bilingual translation synced to playback.
-
-<p align="center">
-  <img src="./assets/feature-youtube.png" alt="YouTube bilingual subtitles" width="80%">
-</p>
-
-- No need to copy subtitles
-- Syncs with playback progress
-- Adjustable font size
-- Smart segment merging reduces flicker
-
-### 4. Image Recognition
-
-Right-click any image or take a screenshot to extract and explain text using AI Vision models.
-
-<p align="center">
-  <img src="./assets/feature-ocr.png" alt="Image recognition" width="80%">
-</p>
-
-- AI Vision mode: understands charts, UI screenshots, handwriting
-- Screenshot mode: select any area of the screen
-- Supports separate model configuration for image recognition
-
-### More Capabilities
-
-| | |
-|:---:|:---|
-| 🧠 **Thinking Mode** | Deeper analysis when you need it |
-| 🔊 **Text-to-Speech** | Read explanations aloud |
-| ⌨️ **Keyboard Shortcuts** | Alt+E explain, Alt+T translate, Alt+S screenshot OCR |
-| 🇯🇵 **Japanese Kana Ruby** | Auto furigana above kanji |
-| 🔒 **Privacy First** | API key stays local; no tracking |
-
----
-
-## 💡 Who's It For
-
-| | |
-|:---:|:---|
-| 🌏 Language Learners | 💻 Developers reading English docs |
-| 📚 Researchers & Academics | ✈️ International Students |
-| 🇯🇵 Japanese Learners | 🎬 People watching foreign videos |
-| 📰 News Readers in Other Languages | 📑 Professionals reading contracts & reports |
-| 🧑‍🏫 Teachers & Translators | 🌍 Travelers planning trips abroad |
-| 🎮 Gamers reading international communities | ✍️ Content creators researching global trends |
-
----
-
-## 🔌 AI Providers
-
-| Provider | Default Model | Format |
-|----------|---------------|--------|
-| **Select AI Built-in** (Default) | deepseek-flash (DeepSeek V4.1 Flash) | OpenAI |
-| **DeepSeek** | deepseek-flash | OpenAI |
-| **OpenAI** | gpt-6-luna | OpenAI |
-| **Anthropic** | claude-haiku-5-5 | Anthropic |
-| **MiniMax** | MiniMax-M3.1-Flash | Anthropic |
-| **Gemini** | gemini-3.8-flash | OpenAI |
-| **Zhipu AI** | glm-5.3-flash | OpenAI |
-| **Kimi** | kimi-k2.6 | OpenAI |
-| **Custom** | User-defined | OpenAI / Anthropic |
-| **MiMo** | mimo-v2.6-flash | OpenAI |
-
----
-
-## ⌨️ Keyboard Shortcuts
-
-| Shortcut | Action |
-|----------|--------|
-| `Alt + E` | Explain selected text |
-| `Alt + T` | Translate selected text or full page |
-| `Alt + S` | Screenshot OCR |
-| `Ctrl + M` | Toggle translation display mode (Bilingual / Replace) |
-| `Esc` | Close explanation panel |
-
-Custom shortcuts can be set at `chrome://extensions/shortcuts`.
-
----
-
-## 🔐 Privacy & Security
-
-| | |
-|:---:|:---|
-| 💾 **Local Storage** | Your API key is stored locally in your browser |
-| 🔒 **No Data Collection** | No user data is uploaded to any server |
-| 🔗 **Direct Provider Connection** | Custom AI requests go straight to the provider, not through our servers |
-| ⚔️ **Minimal Permissions** | Only requests necessary permissions for functionality |
-
----
-
-## ❓ FAQ
-
-<details>
-<summary><strong>Is Select AI free?</strong></summary>
-
-Yes. The extension is free to install and includes a built-in free AI tier with daily limits. You can also add your own API key for unlimited use.
-</details>
-
-<details>
-<summary><strong>Can I use it without an API key?</strong></summary>
-
-Yes. The built-in free tier works out of the box — no configuration needed.
-</details>
-
-<details>
-<summary><strong>How do I get an API key?</strong></summary>
-
-Register at your chosen provider's platform (e.g., OpenAI, Anthropic, DeepSeek) and create a key in the API console. Then paste it into the extension's API Settings.
-</details>
-
-<details>
-<summary><strong>Why is the result empty?</strong></summary>
-
-Common causes: invalid or expired API key, network issues, or selected text too short. Check your API Settings and click "Test Connection".
-</details>
-
-<details>
-<summary><strong>What do error codes mean?</strong></summary>
-
-- 401: Invalid API key
-- 403: Insufficient permissions or model not enabled
-- 429: Too many requests — retry later
-- 500: AI provider server error
-</details>
-
-<details>
-<summary><strong>Which languages are supported?</strong></summary>
-
-All languages supported by the AI models — including English, Chinese, Japanese, Korean, Spanish, French, German, and many more.
-</details>
-
-<details>
-<summary><strong>Does it work on all websites?</strong></summary>
-
-Works on most websites. Excludes chrome:// system pages and some restricted domains.
-</details>
-
-<details>
-<summary><strong>What about image recognition?</strong></summary>
-
-Right-click any image or take a screenshot to extract and explain text using AI Vision models. You can configure a separate model specifically for image recognition, or use your main explanation model if it supports vision.
-</details>
-
----
-
-## 🚀 Quick Start
-
-```
-1. Download select-ai.zip from the latest release
-2. Extract → Chrome → chrome://extensions/
-3. Enable Developer mode → Load unpacked
-4. Select text on any webpage → Click the floating AI button
-```
-
-Or install directly from the [Chrome Web Store](https://chromewebstore.google.com/detail/select-ai-ai%E5%88%92%E8%AF%8D%E8%A7%A3%E9%87%8B/ehcjdmkcnjniaofflhghckpgmjmbgkjh), the [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/select-ai-explain-tra/ihmkejknobkglabjodamfigdhafohcde), or the [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/select-ai-explain-translate/).
-
----
-
-## 📬 Feedback
-
-Built and maintained by [EndlessGr1ef](https://github.com/EndlessGr1ef). If you run into bugs, have ideas, or just want to say hi, feel free to open an issue or reach out.
-
-<div align="center">
-
-⭐ If you found it helpful, give us a star
-
-*Made with ❤️ to make foreign language reading effortless*
-
-</div>

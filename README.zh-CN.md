@@ -1,22 +1,157 @@
-<h1><img src="logo.svg" width="32" height="32" alt="logo" style="vertical-align: middle;"> 解语</h1>
-
-[![Chrome Web Store](https://img.shields.io/badge/Chrome-应用商店-green?style=flat&logo=google-chrome)](https://chromewebstore.google.com/detail/select-ai-ai%E5%88%92%E8%AF%8D%E8%A7%A3%E9%87%8A/ehcjdmkcnjniaofflhghckpgmjmbgkjh) [![Edge 应用商店](https://img.shields.io/badge/Edge-应用商店-blue?style=flat&logo=microsoftedge)](https://microsoftedge.microsoft.com/addons/detail/select-ai-explain-tra/ihmkejknobkglabjodamfigdhafohcde) [![Firefox 应用商店](https://img.shields.io/badge/Firefox-应用商店-orange?style=flat&logo=firefox)](https://addons.mozilla.org/en-US/firefox/addon/select-ai-explain-translate/) [![Website](https://img.shields.io/badge/官网-select--ai.cn-blue?style=flat)](https://select-ai.cn) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript) [![Version](https://img.shields.io/badge/version-v0.24.0-8338ec?style=flat)](./CHANGELOG.md) [![更新日志](https://img.shields.io/badge/更新日志-查看-orange?style=flat)](./CHANGELOG.md) [![English README](https://img.shields.io/badge/English-README-gray?style=flat)](./README.md)
+<h1 align="center">
+  <img src="./logo.svg" width="40" height="40" alt="解语 logo" />
+  解语
+</h1>
 
 <p align="center">
-  <img src="./assets/homepage-demo-hero.png" alt="Select AI demo" width="100%" />
+  <strong>选中即读懂上下文里的意思。</strong><br/>
+  在网页、视频字幕和图片里解释清楚你卡住的地方，而不是给一个孤立词义。
 </p>
 
+<p align="center">
+  <a href="https://chromewebstore.google.com/detail/select-ai-%C2%B7-ai-powered-te/gpcblkadkhgkojljemcaiboceghpjcgi"><img src="https://img.shields.io/badge/Chrome-Web_Store-db2777?style=flat-square&logo=google-chrome&logoColor=white" alt="Chrome Web Store" /></a>
+  <a href="https://microsoftedge.microsoft.com/addons/detail/select-ai-explain-tra/ihmkejknobkglabjodamfigdhafohcde"><img src="https://img.shields.io/badge/Edge-Add--ons-1a1718?style=flat-square&logo=microsoftedge&logoColor=white" alt="Edge Add-ons" /></a>
+  <a href="https://addons.mozilla.org/en-US/firefox/addon/select-ai-explain-translate/"><img src="https://img.shields.io/badge/Firefox-Add--ons-1a1718?style=flat-square&logo=firefox&logoColor=white" alt="Firefox Add-ons" /></a>
+  <a href="https://select-ai.cn"><img src="https://img.shields.io/badge/Website-select--ai.cn-1a1718?style=flat-square&logo=google-chrome&logoColor=white" alt="官网 select-ai.cn" /></a>
+  <a href="./CHANGELOG.md"><img src="https://img.shields.io/badge/version-v0.24.0-db2777?style=flat-square" alt="Version v0.24.0" /></a>
+</p>
 
 <p align="center">
-  <strong>💛 支持项目</strong><br/>
+  <a href="https://chromewebstore.google.com/detail/select-ai-%C2%B7-ai-powered-te/gpcblkadkhgkojljemcaiboceghpjcgi"><strong>安装到 Chrome</strong></a> ·
+  <a href="https://microsoftedge.microsoft.com/addons/detail/select-ai-explain-tra/ihmkejknobkglabjodamfigdhafohcde">Edge</a> ·
+  <a href="https://addons.mozilla.org/en-US/firefox/addon/select-ai-explain-translate/">Firefox</a> ·
+  <a href="https://select-ai.cn/install">安装教程</a> ·
+  <a href="https://github.com/EndlessGr1ef/select_ai/releases/latest">手动安装包</a>
+  <br/>
+  <sub>简体中文 · <a href="./README.md">English</a></sub>
+</p>
+
+<p align="center">
+  <img src="./assets/demo/selection-explain.webp" alt="解语划词解释：结合上下文分节说明选中句子的含义" width="100%" />
+</p>
+
+<p align="center">
+  <sub>划词解释：先读上下文，再按场景分节说明；解释过的内容会留下标记，点一下即可回看。</sub>
+</p>
+
+## 为什么是解语
+
+- **结合上下文解释，而不是机械翻译。** 选中词句、标题、代码或普通句子，解语会读取附近的页面内容判断场景，再用对应的结构解释它在这段话里的意思。解释过的文本会留下标记，点一下即可回看，不用等模型重新回答。
+- **克制、开箱即用。** 内置免费 AI，安装后无需注册或配置 API Key；也可以接入自己的模型服务。v0.24.0 全面改版设置页，模型、语言、划词与朗读设置集中在一处，界面简洁不冗余。
+- **全场景覆盖。** 网页划词、整页对照 / 替换翻译（v0.24.0 起覆盖 YouTube 评论区正文）、YouTube 双语字幕、日语假名标注、图片与截图识别，都在当前页面完成。
+- **语言覆盖更完整。** 输出语言共 11 种；v0.24.0 新增西班牙语、法语、德语、葡萄牙语（巴西）、俄语、阿拉伯语，并按「界面联动 / 仅输出」分组选择。
+
+## 实景效果
+
+<table align="center">
+  <tr>
+    <td align="center" width="50%">
+      <img src="./assets/demo/translation-bilingual.webp" alt="整页对照翻译" width="100%" /><br/>
+      <sub><strong>整页翻译</strong>：对照保留原文，替换直接替代原文；长文分块翻译不截断，v0.24.0 起也会翻译 YouTube 评论区正文。</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="./assets/demo/youtube-subtitles.webp" alt="YouTube 双语字幕" width="100%" /><br/>
+      <sub><strong>YouTube 双语字幕</strong>：复用视频已有字幕轨，译文跟随播放进度；播放器未就绪或广告时自动重试。</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="./assets/demo/image-recognition.webp" alt="图片识别" width="100%" /><br/>
+      <sub><strong>图片识别</strong>：右键图片或框选截图，直接看懂图表、界面、报错与图中文字。</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="./assets/demo/japanese-kana.webp" alt="日语假名标注" width="100%" /><br/>
+      <sub><strong>日语假名标注</strong>：在日文汉字上方标出假名读音，结合上下文解释更顺手。</sub>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <sub>更多说明：<a href="https://select-ai.cn/features">功能总览</a> · <a href="https://select-ai.cn/help">使用指南</a> · <a href="https://select-ai.cn/features/video-subtitles">视频字幕边界</a></sub>
+</p>
+
+## 设置与模型
+
+<p align="center">
+  <img src="./assets/demo/settings-models.webp" alt="v0.24.0 全新设置页与模型提供商选择" width="100%" />
+</p>
+
+<p align="center">
+  <sub>v0.24.0 全新设置页：模型接入、语言、划词与朗读设置集中在一处；内置免费 AI 无需 Key，也可切换自有模型服务。</sub>
+</p>
+
+**内置免费 AI**（解语，开箱即用）
+
+| 提供商 | 默认模型 | 其他可选 |
+|:--|:--|:--|
+| 解语 | DeepSeek V4.1 Flash | DeepSeek V4 Flash |
+
+**自有 API Key**（支持以下服务商；`新` 表示 v0.24.0 新加入或更新的模型 / 默认值，完整列表以设置页为准）
+
+| 提供商 | 默认模型 | 其他可选（当前代） |
+|:--|:--|:--|
+| DeepSeek | DeepSeek V4.1 Flash (1214) `更新` | DeepSeek V4 Pro |
+| OpenAI | GPT-6 Luna | GPT-6.2 Astra / Sol、GPT-6.1 Sol / Terra、GPT-5.6、GPT-5.5、GPT-5.3 Codex |
+| Anthropic | Claude Haiku 5.5 | Claude Fable 5.2 / 5.1、Claude Opus 5.5、Claude Sonnet 5.5 |
+| MiniMax | MiniMax M3.1-Flash | MiniMax M4-Highspeed `新`、MiniMax M4 `新`、MiniMax M3 |
+| Gemini | Gemini 3.8 Flash | Gemini 4 Carbon、Gemini 4 Neon `新`、Gemini Helium `新`、Gemini 4 Hydrogen、Gemini 3.6 Flash 等 |
+| 智谱 AI | GLM-5.3-Flash | GLM-5.4 `新`、GLM-5.3、GLM-5.2、GLM-5.1、GLM-5、GLM-4.7-Flash |
+| Kimi | Kimi K3.1 Pro `新默认` | Kimi K3.1 Pro Highspeed、Kimi K3、Kimi K2.7 Code / Highspeed、Kimi K2.6 |
+| MiMo | MiMo V2.6 Flash | MiMo V2.6 Pro Ultraspeed、MiMo V2.6 Pro |
+| 自定义 | 用户自定义 | OpenAI / Anthropic 兼容接口 |
+
+## 支持语言
+
+**界面联动语言（5）**：简体中文、繁體中文、English、日本語、한국어
+
+**仅输出语言（6，v0.24.0 新增）**：Español（西班牙语）、Français（法语）、Deutsch（德语）、Português (Brasil)（葡萄牙语·巴西）、Русский（俄语）、العربية（阿拉伯语）
+
+输出语言在设置页按分组选择；选择仅输出语言时，界面语言保持不变。
+
+## 安装与边界
+
+### 安装
+
+- 直接安装：[Chrome Web Store](https://chromewebstore.google.com/detail/select-ai-%C2%B7-ai-powered-te/gpcblkadkhgkojljemcaiboceghpjcgi) · [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/select-ai-explain-tra/ihmkejknobkglabjodamfigdhafohcde) · [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/select-ai-explain-translate/)
+- 手动安装：从 [最新 Release](https://github.com/EndlessGr1ef/select_ai/releases/latest) 下载 `select-ai.zip`，解压后在 `chrome://extensions`（Edge 为 `edge://extensions`）开启开发者模式并加载已解压的扩展程序；Firefox 可在 `about:debugging#/runtime/this-firefox` 临时加载。
+- 安装教程：[select-ai.cn/install](https://select-ai.cn/install)
+
+### 诚实边界
+
+- **视频双语字幕只复用视频已有字幕轨**（作者上传或平台自动字幕），不做语音识别转写；没有可用字幕轨的视频不会生成字幕。
+- 当字幕源语言与输出语言一致时，保留原生字幕，不再重复翻译。
+- 不提供本地 PDF / EPUB 文档翻译。
+- 内置免费 AI 有每日额度；也可以添加自己的 API Key，按所选服务商计费。使用自有 Key 时，请求直连所选提供商，API Key 仅保存在浏览器本地。
+- 使用内置免费 AI 时，选中文本会经解语后端处理；详见 [隐私政策](./PRIVACY_POLICY.zh-CN.md)。
+
+### 更多能力
+
+思考模式、文字转语音、自定义提示词（可按站点限定规则）、站点自动翻译，以及快捷键：`Ctrl+E` 解释、`Ctrl+T` 翻译、`Ctrl+S` 截图识别、`Ctrl+M` 切换对照 / 替换显示、`Esc` 关闭解释面板。macOS 上对应 `⌘ Command`，可在浏览器扩展快捷键页自行修改。
+
+## 相关阅读与社区
+
+- 官网：[select-ai.cn](https://select-ai.cn)
+- 功能总览：[select-ai.cn/features](https://select-ai.cn/features)
+- 使用指南：[select-ai.cn/help](https://select-ai.cn/help)
+- 更新日志：[CHANGELOG.md](./CHANGELOG.md) · [select-ai.cn/changelog](https://select-ai.cn/changelog)
+- 文章：[沉浸式翻译和解语怎么选？整页翻译与 AI 划词解释对比](https://select-ai.cn/articles/immersive-translate-vs-ai-context-explanation) · [AI 翻译插件 vs 谷歌翻译：为什么选纯 AI 方案](https://select-ai.cn/articles/why-llm-for-translation) · [一边阅读 一边理解](https://select-ai.cn/articles/about)
+- 反馈：[GitHub Issues](https://github.com/EndlessGr1ef/select_ai/issues)
+- 演示视频：[Bilibili](https://www.bilibili.com/video/BV1hcM26qEr2/)
+
+<p align="center">
+  <strong>交流群与支持</strong><br/>
   <sub>独立开发，没有广告。扫码加入交流群，或者请我喝瓶可乐。</sub>
 </p>
 
 <table align="center">
   <tr>
     <td align="center" valign="top">
-      <img src="https://select-ai.cn/images/wechat-group-code.png" alt="解语交流群二维码" width="180" /><br/>
-      <sub>加入交流群</sub>
+      <img src="./assets/wechat-group-code.png" alt="解语微信交流群二维码" width="180" /><br/>
+      <sub>微信交流群</sub>
+    </td>
+    <td align="center" valign="top">
+      <img src="./assets/xiaohongshu-group-code.png" alt="解语小红书交流群二维码" width="180" /><br/>
+      <sub>小红书交流群</sub>
     </td>
     <td align="center" valign="top">
       <img src="./assets/wechat-reward-code.png" alt="微信赞赏码" width="180" /><br/>
@@ -25,222 +160,15 @@
   </tr>
 </table>
 
----
+## Star History
 
 <p align="center">
-  <img src="./assets/hero-select-explain.png" alt="解语划词解释" width="90%">
+  <a href="https://star-history.com/#EndlessGr1ef/select_ai&Date">
+    <img src="https://api.star-history.com/svg?repos=EndlessGr1ef/select_ai&type=Date" alt="Star History Chart" width="80%" />
+  </a>
 </p>
 
 <p align="center">
-  <img src="./assets/demo.gif" alt="解语使用演示" width="90%">
+  由 <a href="https://github.com/EndlessGr1ef">EndlessGr1ef</a> 独立开发与维护。<br/>
+  如果解语帮你少切了一次页面，欢迎点个 Star。
 </p>
-
-## 🎯 选中即解，语意自明
-
-> **选中文字，AI 基于上下文理解，直接告诉你答案。**
-
-读外文时遇到生词，你是不是也经历过：复制、切换 App、粘贴、等待……好不容易查到意思，刚才的阅读节奏也没了。而且很多工具只给一个孤立的词义，放回原文里到底想表达什么，还是要自己猜。
-
-**解语不是又一个查词工具。** 它想做的是让网页本身具备一层 AI 理解能力：选中就解释，不跳出、不中断，给出的理解贴合上下文。
-
-无需注册，无需配置 API Key，安装即用。
-
----
-
-## ✨ 核心功能
-
-### 1. 划词解释
-
-在任意网页选中文字，解语自动提取上下文并给出解释——不是简单翻译，而是真正贴合语境的理解。
-
-<p align="center">
-  <img src="./assets/feature-explain.png" alt="上下文感知的划词解释" width="80%">
-</p>
-
-- 智能识别术语、标题、代码或普通句子
-- 上下文权重感知，解释更贴合原文
-- 流式响应，逐字呈现
-
-### 2. 双语翻译
-
-长文章也能完整翻译，不再中途截断。原文与译文对照显示。
-
-<p align="center">
-  <img src="./assets/feature-translation.png" alt="双语翻译" width="80%">
-</p>
-
-- Token 感知分块，长内容翻译不截断
-- 翻译和解释可配置不同的 AI 模型
-- 输出语言可自定义
-
-### 3. YouTube 视频双语字幕
-
-看外语视频时一键开启 AI 双语字幕。复用视频已有字幕，AI 实时翻译并用独立字幕 overlay 显示。
-
-<p align="center">
-  <img src="./assets/feature-youtube.png" alt="YouTube 双语字幕" width="80%">
-</p>
-
-- 无需复制字幕，一键开启
-- 跟随播放进度实时同步
-- 字幕字号自由调节
-- 智能合并短片段，减少闪烁
-
-### 4. 图片识别 / 图片理解
-
-右键网页图片或截图，使用 AI Vision 模型提取并解释其中的文字、图表与界面。
-
-<p align="center">
-  <img src="./assets/feature-ocr.png" alt="图片识别" width="80%">
-</p>
-
-- AI Vision 模式：直接看懂图表、UI 截图、手写文字
-- 截图模式：框选屏幕任意区域
-- 支持为图片识别配置独立的 AI 模型
-
-### 更多能力
-
-| | |
-|:---:|:---|
-| 🧠 **思考模式** | 需要更深入分析时一键开启 |
-| 🔊 **文字转语音** | 朗读解释内容，解放双眼 |
-| ⌨️ **键盘快捷键** | Alt+E 解释、Alt+T 翻译、Alt+S 截图识别 |
-| 🇯🇵 **日语假名标注** | 自动为日文汉字标注振假名 |
-| 🔒 **隐私优先** | API Key 本地存储，不追踪用户 |
-
----
-
-## 💡 适合谁用
-
-| | |
-|:---:|:---|
-| 🌏 外语学习者 | 💻 阅读英文技术文档的开发者 |
-| 📚 文献研究者与高校师生 | ✈️ 留学生与准留学生 |
-| 🇯🇵 日语学习者 | 🎬 看外语视频的用户 |
-| 📰 外文资讯读者 | 📑 需要读外文合同/报告的职场人 |
-| 🧑‍🏫 教师与翻译从业者 | 🌍 出境旅行规划者 |
-| 🎮 浏览国际游戏社区的玩家 | ✍️ 需要研究全球趋势的内容创作者 |
-
----
-
-## 🔌 AI 提供商
-
-| 提供商 | 默认模型 | 格式 |
-|--------|----------|------|
-| **解语**（默认） | deepseek-flash（DeepSeek V4.1 Flash） | OpenAI |
-| **DeepSeek** | deepseek-flash | OpenAI |
-| **OpenAI** | gpt-6-luna | OpenAI |
-| **Anthropic** | claude-haiku-5-5 | Anthropic |
-| **MiniMax** | MiniMax-M3.1-Flash | Anthropic |
-| **Gemini** | gemini-3.8-flash | OpenAI |
-| **智谱 AI** | glm-5.3-flash | OpenAI |
-| **Kimi** | kimi-k2.6 | OpenAI |
-| **自定义** | 用户自定义 | OpenAI / Anthropic |
-| **MiMo** | mimo-v2.6-flash | OpenAI |
-
----
-
-## ⌨️ 键盘快捷键
-
-| 快捷键 | 作用 |
-|--------|------|
-| `Alt + E` | 解释选中文本 |
-| `Alt + T` | 翻译选中文本或整页 |
-| `Alt + S` | 截图识别 |
-| `Ctrl + M` | 切换翻译显示模式（对照 / 替换） |
-| `Esc` | 关闭解释面板 |
-
-可在 `chrome://extensions/shortcuts` 自定义任意快捷键。
-
----
-
-## 🔐 隐私与安全
-
-| | |
-|:---:|:---|
-| 💾 **本地存储** | API Key 仅保存在浏览器本地 |
-| 🔒 **不收集数据** | 不上传任何用户数据到服务器 |
-| 🔗 **直连提供商** | 使用自定义 AI 时，请求直接发往提供商，不经我们的服务器 |
-| ⚔️ **最小权限** | 仅请求功能所需的最小权限 |
-
----
-
-## ❓ 常见问题
-
-<details>
-<summary><strong>解语是免费的吗？</strong></summary>
-
-扩展本身免费安装，内置免费 AI 额度（有每日限额）。也可以添加自己的 API Key，无限使用。
-</details>
-
-<details>
-<summary><strong>不填 API Key 能用吗？</strong></summary>
-
-可以。内置免费额度开箱即用，无需任何配置。
-</details>
-
-<details>
-<summary><strong>如何获取 API Key？</strong></summary>
-
-在对应 AI 提供商官网注册账号，在控制台或 API 管理页面创建 Key。例如：OpenAI（platform.openai.com）、Anthropic（console.anthropic.com）、MiniMax（platform.minimax.io）。
-</details>
-
-<details>
-<summary><strong>为什么返回结果是空的？</strong></summary>
-
-可能原因：1) API Key 不正确或已过期；2) 网络连接问题；3) 选中文本过短。请检查 API 设置中的 Key 是否正确，并点击「测试连接」。
-</details>
-
-<details>
-<summary><strong>错误代码代表什么？</strong></summary>
-
-- 401：API Key 无效
-- 403：权限不足或未开通模型
-- 429：请求过于频繁，稍后重试
-- 500：AI 服务端问题
-</details>
-
-<details>
-<summary><strong>支持哪些语言？</strong></summary>
-
-支持底层 AI 模型能处理的所有语言，包括中文、英语、日语、韩语、西班牙语、法语、德语等。
-</details>
-
-<details>
-<summary><strong>支持所有网站吗？</strong></summary>
-
-支持大多数网站，chrome:// 等系统页面和部分受限域名除外。
-</details>
-
-<details>
-<summary><strong>图片识别需要下载什么？</strong></summary>
-
-使用 AI Vision 模型进行图片识别，无需下载额外文件。你可以为图片识别配置独立的 AI 模型，也可以使用支持 Vision 的主解释模型。
-</details>
-
----
-
-## 🚀 快速开始
-
-```
-1. 从最新 Release 下载 select-ai.zip
-2. 解压 → 打开 Chrome → 访问 chrome://extensions/
-3. 开启开发者模式 → 加载已解压的扩展程序
-4. 在任意网页选中文字 → 点击悬浮 AI 按钮
-```
-
-也可以直接从 [Chrome 应用商店](https://chromewebstore.google.com/detail/select-ai-ai%E5%88%92%E8%AF%8D%E8%A7%A3%E9%87%8A/ehcjdmkcnjniaofflhghckpgmjmbgkjh)、[Edge 应用商店](https://microsoftedge.microsoft.com/addons/detail/select-ai-explain-tra/ihmkejknobkglabjodamfigdhafohcde) 或 [Firefox 应用商店](https://addons.mozilla.org/en-US/firefox/addon/select-ai-explain-translate/) 安装。
-
----
-
-## 📬 反馈
-
-由 [EndlessGr1ef](https://github.com/EndlessGr1ef) 独立开发与维护。遇到 bug、有想法，或者只是想聊聊，欢迎提交 issue 或联系作者。
-
-<div align="center">
-
-⭐ 喜欢的话，点个 Star 支持
-
-*Made with ❤️，让外文阅读更轻松*
-
-</div>
