@@ -145,16 +145,16 @@ Thinking mode, text-to-speech, custom prompts (per-site rules), automatic site t
 
 <table align="center">
   <tr>
-    <td align="center" valign="top">
-      <img src="./assets/wechat-group-code.png" alt="Jieyu WeChat community group QR code" width="180" /><br/>
+    <td align="center" valign="bottom">
+      <img src="./assets/wechat-group-code.png" alt="Jieyu WeChat community group QR code" height="180" /><br/>
       <sub>WeChat group</sub>
     </td>
-    <td align="center" valign="top">
-      <img src="./assets/xiaohongshu-group-code.png" alt="Jieyu Xiaohongshu community group QR code" width="180" /><br/>
+    <td align="center" valign="bottom">
+      <img src="./assets/xiaohongshu-group-code.png" alt="Jieyu Xiaohongshu community group QR code" height="180" /><br/>
       <sub>Xiaohongshu group</sub>
     </td>
-    <td align="center" valign="top">
-      <img src="./assets/wechat-reward-code.png" alt="WeChat reward code" width="180" /><br/>
+    <td align="center" valign="bottom">
+      <img src="./assets/wechat-reward-code.png" alt="WeChat reward code" height="180" /><br/>
       <sub>Buy me a cola</sub>
     </td>
   </tr>

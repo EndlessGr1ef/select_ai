@@ -145,16 +145,16 @@
 
 <table align="center">
   <tr>
-    <td align="center" valign="top">
-      <img src="./assets/wechat-group-code.png" alt="解语微信交流群二维码" width="180" /><br/>
+    <td align="center" valign="bottom">
+      <img src="./assets/wechat-group-code.png" alt="解语微信交流群二维码" height="180" /><br/>
       <sub>微信交流群</sub>
     </td>
-    <td align="center" valign="top">
-      <img src="./assets/xiaohongshu-group-code.png" alt="解语小红书交流群二维码" width="180" /><br/>
+    <td align="center" valign="bottom">
+      <img src="./assets/xiaohongshu-group-code.png" alt="解语小红书交流群二维码" height="180" /><br/>
       <sub>小红书交流群</sub>
     </td>
-    <td align="center" valign="top">
-      <img src="./assets/wechat-reward-code.png" alt="微信赞赏码" width="180" /><br/>
+    <td align="center" valign="bottom">
+      <img src="./assets/wechat-reward-code.png" alt="微信赞赏码" height="180" /><br/>
       <sub>请我喝瓶可乐</sub>
     </td>
   </tr>
