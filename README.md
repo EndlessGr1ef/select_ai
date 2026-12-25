@@ -41,6 +41,36 @@
 - **One extension across reading scenarios.** Selection explanations, full-page Bilingual / Replace translation (v0.24.0 also covers YouTube comment bodies), YouTube bilingual subtitles, Japanese kana ruby, and image / screenshot understanding all happen on the page you are already reading.
 - **A fuller set of output languages.** 11 output languages in total. v0.24.0 adds Spanish, French, German, Portuguese (Brazil), Russian, and Arabic, with a grouped picker that separates interface-linked languages from output-only languages.
 
+## New in v0.25.0
+
+<p align="center">
+  <img src="./assets/demo/input-translate.webp" alt="Input-box translation: select text, hover the blue dot to replace in place with one-click undo" width="100%" /><br/>
+  <sub><strong>Input-box translation (blue dot)</strong>: Select text inside inputs, text areas, or rich-text editors (including Confluence and Slack / Teams web, plus same-origin / <code>srcdoc</code> iframes). Hover (default) or click the blue dot to replace it in place with the translation — or polish same-language text — with one-click undo and copy fallback.</sub>
+</p>
+
+<table align="center">
+  <tr>
+    <td align="center" width="50%">
+      <img src="./assets/demo/plain-explain.webp" alt="Plain explanation mode compared with classic structured explanation" width="100%" /><br/>
+      <sub><strong>Plain explanations (说人话)</strong>: One-click toggle beside the first heading switches from structured breakdown to a direct takeaway.</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="./assets/demo/idiomatic-chinese.webp" alt="Idiomatic Chinese full-page translation compared with standard literal translation" width="100%" /><br/>
+      <sub><strong>Idiomatic Chinese (地道中文)</strong>: Default for Simplified Chinese webpage translation — trims translationese and long nested modifiers while keeping meaning intact.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="./assets/demo/x-video-subtitles.webp" alt="X (Twitter) video bilingual subtitles" width="75%" /><br/>
+      <sub><strong>X (Twitter) video bilingual subtitles</strong>: Reuses native caption tracks inside the player, with bilingual SRT and plain-text export.</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="./assets/demo/image-recognition-table.webp" alt="Hover image AI recognition outputting a structured comparison table" width="100%" /><br/>
+      <sub><strong>Hover AI image recognition</strong>: Hover a chart or benchmark image and click recognize to get a one-line conclusion plus a clean Markdown table.</sub>
+    </td>
+  </tr>
+</table>
+
 ## In Action
 
 <table align="center">
@@ -84,7 +114,7 @@
 
 | Provider | Default model | Other selectable models |
 |:--|:--|:--|
-| Jieyu | DeepSeek V4.1 Flash | — |
+| Jieyu | DeepSeek V4.1 Flash | DeepSeek V4.1 Flash (Pro) (Pro-only; thinking off by default) |
 
 **Bring your own API key** (providers below; the settings page has the full list)
 
@@ -126,7 +156,7 @@ Output languages use a grouped picker in settings. Choosing an output-only langu
 
 ### More capabilities
 
-Input-box translation (select text in an input and click the blue dot to translate or polish in place, with one-click undo and its own target language), Plain explanations (one-click concise answers beside the first heading), thinking mode, text-to-speech, custom prompts (per-site rules), automatic site translation, and keyboard shortcuts: `Ctrl+E` explain, `Ctrl+T` translate, `Ctrl+S` screenshot recognition, `Ctrl+M` toggle Bilingual / Replace, `Esc` close the explanation panel. On macOS these map to `⌘ Command` and can be changed on the browser's extension shortcuts page.
+Input-box translation (select text in an input, Confluence, or Slack / Teams web editor and hover — default — or click the blue dot to translate or polish in place, with one-click undo and its own target language), Plain explanations (one-click concise answers beside the first heading), Idiomatic Chinese webpage translation (default for Simplified Chinese), thinking mode, text-to-speech, custom prompts (per-site rules), automatic site translation, and keyboard shortcuts: `Ctrl+E` explain, `Ctrl+T` translate, `Ctrl+S` screenshot recognition, `Ctrl+M` toggle Bilingual / Replace, `Esc` close the explanation panel. On macOS these map to `⌘ Command` and can be changed on the browser's extension shortcuts page.
 
 ## Reading & Community
 

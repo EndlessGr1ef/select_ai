@@ -8,11 +8,12 @@ Notable user-facing changes to Select AI are recorded here. For installation pac
 
 ### Added / 新增
 
-- Input-box translation: select text inside an input, text area or editable field and click the blue dot to replace it in place with the translation; text already in your target language is polished instead, with one-click undo and a separate target-language setting. / 输入框划词翻译：在输入框、文本域和可编辑区域选中文字后点蓝色小圆点，就地替换为译文；所选文字已是目标语言时改为地道润色，支持一键撤销，并可单独设置输入框翻译目标语言。
+- Input-box translation: select text inside an input, text area or editable surface — including rich-text editors such as Confluence and Slack / Teams web, plus same-origin / `srcdoc` editable frames — and a blue dot appears; trigger follows your explanation hover / click setting (hover by default) to replace it in place with the translation, while text already in your target language is polished instead. Supports one-click undo, copy fallback, a separate on/off switch and an independent target-language setting (English by default). / 输入框划词翻译：在输入框、文本域或可编辑区域（含 Confluence、Slack / Teams 网页版等主流富文本编辑器与同源 / `srcdoc` iframe 内嵌编辑框）选中文字后出现蓝色小圆点，触发方式跟随划词解释的悬停 / 点击设置（默认悬停触发）；触发后原位替换为译文，所选文字已是目标语言时改为地道润色，支持一键撤销与复制兜底，并可单独开关与设置目标语言（默认英语，独立于界面语言）。
 
 ### Changed / 改进
 
 - Model lineup updated: Google Gemini now defaults to Gemini Helium; GPT-5.3 Codex, the Kimi K2 line and Gemini 4 Argon are removed, and saved selections of retired models fall back to the default. / 模型阵容更新：Google Gemini 默认模型切换为 Gemini Helium；移除已下线的 GPT-5.3 Codex、Kimi K2 系列与 Gemini 4 Argon，已选旧模型的会自动切回默认。
+- The Pro-only model is now DeepSeek V4.1 Flash (Pro) (`deepseek-v4.1-flash`): its thinking switch now works (off by default, enabling deeper reasoning only when turned on), and saved selections of DeepSeek V4.1 Flash Fast fall back to the default model. / Pro 专属模型更新为 DeepSeek V4.1 Flash (Pro)（`deepseek-v4.1-flash`）：思考开关已生效，默认关闭、打开后才启用深度思考；此前选中旧版 DeepSeek V4.1 Flash Fast 的会自动切回默认模型。
 - More accurate IPA in explanations: phonetic hints now appear only for words and short phrases, not full sentences. / 划词解释音标更准确：只在选中单词、词组等术语类内容时显示音标，整句解释不再附带音标。
 
 ## [v0.24.5] - 2026-12-23

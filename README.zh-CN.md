@@ -41,6 +41,36 @@
 - **全场景覆盖。** 网页划词、整页对照 / 替换翻译（v0.24.0 起覆盖 YouTube 评论区正文）、YouTube 双语字幕、日语假名标注、图片与截图识别，都在当前页面完成。
 - **语言覆盖更完整。** 输出语言共 11 种；v0.24.0 新增西班牙语、法语、德语、葡萄牙语（巴西）、俄语、阿拉伯语，并按「界面联动 / 仅输出」分组选择。
 
+## 新功能实拍
+
+<p align="center">
+  <img src="./assets/demo/input-translate.webp" alt="输入框划词翻译：选中文字后蓝色小圆点原地替换并支持撤销" width="100%" /><br/>
+  <sub><strong>输入框划词翻译（蓝色小圆点）</strong>：在输入框、文本域及富文本编辑器（含 Confluence、Slack / Teams 网页版及同源 / <code>srcdoc</code> iframe 内嵌编辑框）选中文字后，悬停（默认）或点击蓝色小圆点即可原地替换为译文；同语言自动地道润色，支持一键撤销与复制兜底。</sub>
+</p>
+
+<table align="center">
+  <tr>
+    <td align="center" width="50%">
+      <img src="./assets/demo/plain-explain.webp" alt="说人话模式与原版分节解释对比" width="100%" /><br/>
+      <sub><strong>划词「说人话」</strong>：首行标题旁一键切换，从结构化拆解切到大白话结论。</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="./assets/demo/idiomatic-chinese.webp" alt="全文翻译地道中文与标准直译对比" width="100%" /><br/>
+      <sub><strong>全文「地道中文」</strong>：简体中文网页翻译默认开启，拆开长定语、去翻译腔且不丢信息。</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="./assets/demo/x-video-subtitles.webp" alt="X（Twitter）视频双语字幕" width="75%" /><br/>
+      <sub><strong>X（Twitter）视频双语字幕</strong>：读取原生字幕轨叠加双语译文，支持导出双语 SRT 与纯文本文稿。</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="./assets/demo/image-recognition-table.webp" alt="悬停 AI 识图输出结构化对比表格" width="100%" /><br/>
+      <sub><strong>悬停 AI 识图</strong>：鼠标停在跑分图或架构图上点「识图」，先给结论再直出清晰对比表格。</sub>
+    </td>
+  </tr>
+</table>
+
 ## 实景效果
 
 <table align="center">
@@ -84,7 +114,7 @@
 
 | 提供商 | 默认模型 | 其他可选 |
 |:--|:--|:--|
-| 解语 | DeepSeek V4.1 Flash | — |
+| 解语 | DeepSeek V4.1 Flash | DeepSeek V4.1 Flash (Pro)（Pro 专属，思考开关默认关闭） |
 
 **自有 API Key**（支持以下服务商；完整列表以设置页为准）
 
@@ -126,7 +156,7 @@
 
 ### 更多能力
 
-输入框划词翻译（在输入框选中文字后点蓝色小圆点，原位翻译或润色，可一键撤销并单独设置目标语言）、说人话模式（首行标题旁一键切换精简直答）、思考模式、文字转语音、自定义提示词（可按站点限定规则）、站点自动翻译，以及快捷键：`Ctrl+E` 解释、`Ctrl+T` 翻译、`Ctrl+S` 截图识别、`Ctrl+M` 切换对照 / 替换显示、`Esc` 关闭解释面板。macOS 上对应 `⌘ Command`，可在浏览器扩展快捷键页自行修改。
+输入框划词翻译（在输入框及 Confluence、Slack / Teams 网页版编辑器中选中文字，悬停默认或点击蓝色小圆点原地翻译或润色，可一键撤销并单独设置目标语言）、说人话模式（首行标题旁一键切换精简直答）、地道中文翻译（简体中文网页翻译默认开启）、思考模式、文字转语音、自定义提示词（可按站点限定规则）、站点自动翻译，以及快捷键：`Ctrl+E` 解释、`Ctrl+T` 翻译、`Ctrl+S` 截图识别、`Ctrl+M` 切换对照 / 替换显示、`Esc` 关闭解释面板。macOS 上对应 `⌘ Command`，可在浏览器扩展快捷键页自行修改。
 
 ## 相关阅读与社区
 
