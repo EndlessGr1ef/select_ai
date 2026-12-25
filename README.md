@@ -13,7 +13,7 @@
   <a href="https://microsoftedge.microsoft.com/addons/detail/select-ai-explain-tra/ihmkejknobkglabjodamfigdhafohcde"><img src="https://img.shields.io/badge/Edge-Add--ons-1a1718?style=flat-square&logo=microsoftedge&logoColor=white" alt="Edge Add-ons" /></a>
   <a href="https://addons.mozilla.org/en-US/firefox/addon/select-ai-explain-translate/"><img src="https://img.shields.io/badge/Firefox-Add--ons-1a1718?style=flat-square&logo=firefox&logoColor=white" alt="Firefox Add-ons" /></a>
   <a href="https://select-ai.cn"><img src="https://img.shields.io/badge/Website-select--ai.cn-1a1718?style=flat-square&logo=google-chrome&logoColor=white" alt="Website select-ai.cn" /></a>
-  <a href="./CHANGELOG.md"><img src="https://img.shields.io/badge/version-v0.24.0-db2777?style=flat-square" alt="Version v0.24.0" /></a>
+  <a href="./CHANGELOG.md"><img src="https://img.shields.io/badge/version-v0.25.0-db2777?style=flat-square" alt="Version v0.25.0" /></a>
 </p>
 
 <p align="center">
@@ -84,19 +84,19 @@
 
 | Provider | Default model | Other selectable models |
 |:--|:--|:--|
-| Jieyu | DeepSeek V4.1 Flash | DeepSeek V4 Flash |
+| Jieyu | DeepSeek V4.1 Flash | — |
 
-**Bring your own API key** (providers below; `new` marks models or defaults added or updated in v0.24.0; the settings page has the full list)
+**Bring your own API key** (providers below; the settings page has the full list)
 
 | Provider | Default model | Other selectable models (current generation) |
 |:--|:--|:--|
-| DeepSeek | DeepSeek V4.1 Flash (1214) `updated` | DeepSeek V4 Pro |
-| OpenAI | GPT-6 Luna | GPT-6.2 Astra / Sol, GPT-6.1 Sol / Terra, GPT-5.6, GPT-5.5, GPT-5.3 Codex |
+| DeepSeek | DeepSeek V4.1 Flash (1214) | DeepSeek V4 Pro |
+| OpenAI | GPT-6 Luna | GPT-6.2 Astra / Sol, GPT-6.1 Sol / Terra, GPT-5.6, GPT-5.5 |
 | Anthropic | Claude Haiku 5.5 | Claude Fable 5.2 / 5.1, Claude Opus 5.5, Claude Sonnet 5.5 |
-| MiniMax | MiniMax M3.1-Flash | MiniMax M4-Highspeed `new`, MiniMax M4 `new`, MiniMax M3 |
-| Gemini | Gemini 3.8 Flash | Gemini 4 Carbon, Gemini 4 Neon `new`, Gemini Helium `new`, Gemini 4 Hydrogen, Gemini 3.6 Flash, and more |
-| Z.ai | GLM-5.3-Flash | GLM-5.4 `new`, GLM-5.3, GLM-5.2, GLM-5.1, GLM-5, GLM-4.7-Flash |
-| Kimi | Kimi K3.1 Pro `new default` | Kimi K3.1 Pro Highspeed, Kimi K3, Kimi K2.7 Code / Highspeed, Kimi K2.6 |
+| MiniMax | MiniMax M3.1-Flash | MiniMax M4-Highspeed, MiniMax M4, MiniMax M3 |
+| Gemini | Gemini Helium | Gemini 4 Carbon, Gemini 4 Neon, Gemini 4 Hydrogen, Gemini 3.8 Flash, Gemini 3.6 Flash, and more |
+| Z.ai | GLM-5.3-Flash | GLM-5.4, GLM-5.3, GLM-5.2, GLM-5.1, GLM-5, GLM-4.7-Flash |
+| Kimi | Kimi K3.1 Pro | Kimi K3.1 Pro Highspeed, Kimi K3 |
 | MiMo | MiMo V2.6 Flash | MiMo V2.6 Pro Ultraspeed, MiMo V2.6 Pro |
 | Custom | User-defined | OpenAI / Anthropic-compatible endpoints |
 
@@ -126,7 +126,7 @@ Output languages use a grouped picker in settings. Choosing an output-only langu
 
 ### More capabilities
 
-Thinking mode, text-to-speech, custom prompts (per-site rules), automatic site translation, and keyboard shortcuts: `Ctrl+E` explain, `Ctrl+T` translate, `Ctrl+S` screenshot recognition, `Ctrl+M` toggle Bilingual / Replace, `Esc` close the explanation panel. On macOS these map to `⌘ Command` and can be changed on the browser's extension shortcuts page.
+Input-box translation (select text in an input and click the blue dot to translate or polish in place, with one-click undo and its own target language), Plain explanations (one-click concise answers beside the first heading), thinking mode, text-to-speech, custom prompts (per-site rules), automatic site translation, and keyboard shortcuts: `Ctrl+E` explain, `Ctrl+T` translate, `Ctrl+S` screenshot recognition, `Ctrl+M` toggle Bilingual / Replace, `Esc` close the explanation panel. On macOS these map to `⌘ Command` and can be changed on the browser's extension shortcuts page.
 
 ## Reading & Community
 

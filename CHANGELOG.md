@@ -4,6 +4,37 @@ Notable user-facing changes to Select AI are recorded here. For installation pac
 
 这里记录解语面向用户的重要更新。安装包与完整发布说明请前往 [GitHub Releases](https://github.com/EndlessGr1ef/select_ai/releases) 查看。
 
+## [v0.25.0] - 2026-12-25
+
+### Added / 新增
+
+- Input-box translation: select text inside an input, text area or editable field and click the blue dot to replace it in place with the translation; text already in your target language is polished instead, with one-click undo and a separate target-language setting. / 输入框划词翻译：在输入框、文本域和可编辑区域选中文字后点蓝色小圆点，就地替换为译文；所选文字已是目标语言时改为地道润色，支持一键撤销，并可单独设置输入框翻译目标语言。
+
+### Changed / 改进
+
+- Model lineup updated: Google Gemini now defaults to Gemini Helium; GPT-5.3 Codex, the Kimi K2 line and Gemini 4 Argon are removed, and saved selections of retired models fall back to the default. / 模型阵容更新：Google Gemini 默认模型切换为 Gemini Helium；移除已下线的 GPT-5.3 Codex、Kimi K2 系列与 Gemini 4 Argon，已选旧模型的会自动切回默认。
+- More accurate IPA in explanations: phonetic hints now appear only for words and short phrases, not full sentences. / 划词解释音标更准确：只在选中单词、词组等术语类内容时显示音标，整句解释不再附带音标。
+
+## [v0.24.5] - 2026-12-23
+
+### Added / 新增
+
+- Select to Explain adds a one-click "Plain" switch: tap it beside the first heading for concise direct answers, short terms show IPA, and follow-ups in the Panel stay aligned. / 划词解释新增「说人话」一键切换：首行标题旁点一下切到精简直答，短词会显示音标，面板内追问也同步对齐。
+- Webpage images offer one-click AI recognition: hover an image for the recognition button, with image-fit output, table rendering and a collapsible original-text drawer. / 网页图片支持悬停浮标一键 AI 识图：鼠标停在图片上出现识图按钮，输出按图片类型自适应，支持表格渲染与原文折叠。
+- Bilingual subtitles for X (Twitter) videos: reads the video's own native caption track and layers AI translations inside the player in sync with playback, toggled right in the player, with bilingual SRT and plain-text export. / X（Twitter）推文视频新增双语字幕：读取视频自带的原生字幕轨，AI 译文叠在播放器里跟随播放进度出现，可在播放器里直接开关，并能导出双语 SRT 与纯文本文稿。
+
+### Changed / 改进
+
+- Click the model name atop the Panel to switch saved models; steadier skeleton transitions, page-style isolation, and a generating beam on the floating translate button. / 划词面板点顶部模型名可快速切换常用模型，面板骨架屏与网页样式隔离更稳定；悬浮翻译按钮新增生成中流光动效。
+- The built-in free service now defaults to DeepSeek V4.1 Flash. / 免费服务默认模型统一升级为 DeepSeek V4.1 Flash。
+- Settings account tab redesigned: account info, cloud backup and redemption cards now share the new design system, with a tidier collapsed redemption entry. / 设置页账号标签页改版：账号信息、云备份与兑换卡片统一为新的设计样式，兑换入口收起后更清爽。
+
+### Fixed / 修复
+
+- When your output language matches the X video's caption language, no AI translation is requested and the native captions stay on screen. / 输出语言与 X 视频字幕原语言相同时不调用 AI 翻译，保留原生字幕直接观看。
+- X video subtitles now size themselves separately for window and fullscreen playback, stay clear of player controls in short windows, and hold steady through fullscreen changes and player re-renders. / X 视频字幕在窗口与全屏下分别适配字号与位置，短窗口里不再被播放器控件遮挡，全屏切换与播放器重绘后字幕保持稳定。
+- X captions load more reliably: videos without a caption track say why, failed or delayed loads offer a retry button, and the pre-playback hint no longer sticks once the video is playing. / X 视频字幕加载更稳：没有字幕轨时直接说明原因，加载失败或暂时取不到字幕时可点击重试，已经开始播放后不再卡在「播放视频后加载」提示。
+
 ## [v0.24.0] - 2026-12-20
 
 ### Added / 新增

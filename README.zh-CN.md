@@ -13,7 +13,7 @@
   <a href="https://microsoftedge.microsoft.com/addons/detail/select-ai-explain-tra/ihmkejknobkglabjodamfigdhafohcde"><img src="https://img.shields.io/badge/Edge-Add--ons-1a1718?style=flat-square&logo=microsoftedge&logoColor=white" alt="Edge Add-ons" /></a>
   <a href="https://addons.mozilla.org/en-US/firefox/addon/select-ai-explain-translate/"><img src="https://img.shields.io/badge/Firefox-Add--ons-1a1718?style=flat-square&logo=firefox&logoColor=white" alt="Firefox Add-ons" /></a>
   <a href="https://select-ai.cn"><img src="https://img.shields.io/badge/Website-select--ai.cn-1a1718?style=flat-square&logo=google-chrome&logoColor=white" alt="官网 select-ai.cn" /></a>
-  <a href="./CHANGELOG.md"><img src="https://img.shields.io/badge/version-v0.24.0-db2777?style=flat-square" alt="Version v0.24.0" /></a>
+  <a href="./CHANGELOG.md"><img src="https://img.shields.io/badge/version-v0.25.0-db2777?style=flat-square" alt="Version v0.25.0" /></a>
 </p>
 
 <p align="center">
@@ -84,19 +84,19 @@
 
 | 提供商 | 默认模型 | 其他可选 |
 |:--|:--|:--|
-| 解语 | DeepSeek V4.1 Flash | DeepSeek V4 Flash |
+| 解语 | DeepSeek V4.1 Flash | — |
 
-**自有 API Key**（支持以下服务商；`新` 表示 v0.24.0 新加入或更新的模型 / 默认值，完整列表以设置页为准）
+**自有 API Key**（支持以下服务商；完整列表以设置页为准）
 
 | 提供商 | 默认模型 | 其他可选（当前代） |
 |:--|:--|:--|
-| DeepSeek | DeepSeek V4.1 Flash (1214) `更新` | DeepSeek V4 Pro |
-| OpenAI | GPT-6 Luna | GPT-6.2 Astra / Sol、GPT-6.1 Sol / Terra、GPT-5.6、GPT-5.5、GPT-5.3 Codex |
+| DeepSeek | DeepSeek V4.1 Flash (1214) | DeepSeek V4 Pro |
+| OpenAI | GPT-6 Luna | GPT-6.2 Astra / Sol、GPT-6.1 Sol / Terra、GPT-5.6、GPT-5.5 |
 | Anthropic | Claude Haiku 5.5 | Claude Fable 5.2 / 5.1、Claude Opus 5.5、Claude Sonnet 5.5 |
-| MiniMax | MiniMax M3.1-Flash | MiniMax M4-Highspeed `新`、MiniMax M4 `新`、MiniMax M3 |
-| Gemini | Gemini 3.8 Flash | Gemini 4 Carbon、Gemini 4 Neon `新`、Gemini Helium `新`、Gemini 4 Hydrogen、Gemini 3.6 Flash 等 |
-| 智谱 AI | GLM-5.3-Flash | GLM-5.4 `新`、GLM-5.3、GLM-5.2、GLM-5.1、GLM-5、GLM-4.7-Flash |
-| Kimi | Kimi K3.1 Pro `新默认` | Kimi K3.1 Pro Highspeed、Kimi K3、Kimi K2.7 Code / Highspeed、Kimi K2.6 |
+| MiniMax | MiniMax M3.1-Flash | MiniMax M4-Highspeed、MiniMax M4、MiniMax M3 |
+| Gemini | Gemini Helium | Gemini 4 Carbon、Gemini 4 Neon、Gemini 4 Hydrogen、Gemini 3.8 Flash、Gemini 3.6 Flash 等 |
+| 智谱 AI | GLM-5.3-Flash | GLM-5.4、GLM-5.3、GLM-5.2、GLM-5.1、GLM-5、GLM-4.7-Flash |
+| Kimi | Kimi K3.1 Pro | Kimi K3.1 Pro Highspeed、Kimi K3 |
 | MiMo | MiMo V2.6 Flash | MiMo V2.6 Pro Ultraspeed、MiMo V2.6 Pro |
 | 自定义 | 用户自定义 | OpenAI / Anthropic 兼容接口 |
 
@@ -126,7 +126,7 @@
 
 ### 更多能力
 
-思考模式、文字转语音、自定义提示词（可按站点限定规则）、站点自动翻译，以及快捷键：`Ctrl+E` 解释、`Ctrl+T` 翻译、`Ctrl+S` 截图识别、`Ctrl+M` 切换对照 / 替换显示、`Esc` 关闭解释面板。macOS 上对应 `⌘ Command`，可在浏览器扩展快捷键页自行修改。
+输入框划词翻译（在输入框选中文字后点蓝色小圆点，原位翻译或润色，可一键撤销并单独设置目标语言）、说人话模式（首行标题旁一键切换精简直答）、思考模式、文字转语音、自定义提示词（可按站点限定规则）、站点自动翻译，以及快捷键：`Ctrl+E` 解释、`Ctrl+T` 翻译、`Ctrl+S` 截图识别、`Ctrl+M` 切换对照 / 替换显示、`Esc` 关闭解释面板。macOS 上对应 `⌘ Command`，可在浏览器扩展快捷键页自行修改。
 
 ## 相关阅读与社区
 
