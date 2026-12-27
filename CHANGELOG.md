@@ -4,6 +4,22 @@ Notable user-facing changes to Select AI are recorded here. For installation pac
 
 这里记录解语面向用户的重要更新。安装包与完整发布说明请前往 [GitHub Releases](https://github.com/EndlessGr1ef/select_ai/releases) 查看。
 
+## [v0.25.2] - 2026-12-26
+
+### Added / 新增
+
+- The Help tab adds an illustrated "Pin to toolbar" walkthrough and a collapsible "Tips you may have missed" list (hide each tip, restore them all, and jump straight to the matching setting). / 设置页帮助标签新增「把解语固定到浏览器工具栏」图解步骤卡与「你可能没发现的实用技巧」可折叠清单（可逐条隐藏、一键恢复并直达对应设置）。
+
+### Changed / 改进
+
+- Shortcuts page redesigned: global shortcuts and in-panel actions are now grouped separately, with notes for maximizing the Panel (F11 / ⌘⇧F, double-click the title bar) and closing it. / 设置页快捷键页改版：拆分为「全局快捷键」与「面板内快捷操作」两组，补充面板最大化（F11 / ⌘⇧F、双击标题栏）与关闭面板说明。
+- Help is now Guide, and the tips list starts folded. / 设置页「帮助」标签更名为「使用指引」，「你可能没发现的实用技巧」默认折叠。
+- Settings polish: a one-click "Enable separate vision model" button when the main model lacks image support, and one shared rose accent across Settings and Popup. / 界面细节优化：主模型不支持图片识别时新增「开启独立识图模型」一键按钮并定位到对应设置；设置页与弹窗强调色统一为玫红色系。
+
+### Fixed / 修复
+
+- X video no-captions notice: now a compact single-line pill that fades out after 3.5 seconds (paused on hover or focus, dismissed on click). / X 推文视频无字幕轨提示优化：改为单行紧凑胶囊并在 3.5 秒后自动淡出（悬停 / 聚焦暂停，点击立即关闭）。
+
 ## [v0.25.0] - 2026-12-25
 
 ### Added / 新增
