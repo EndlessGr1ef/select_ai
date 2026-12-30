@@ -8,16 +8,19 @@ Notable user-facing changes to Select AI are recorded here. For installation pac
 
 ### Added / 新增
 
-- AI Summary for YouTube and X videos: tap the sparkle capsule at the top-right of the player for a one-sentence TL;DR, 3–6 highlights ranked by importance (no timestamps) and key terms; the panel can be dragged anywhere, resized in 8 directions with remembered size, maximized and used in fullscreen. / YouTube 与 X 视频新增「AI 总结」：点击播放器右上角的星辉胶囊，即可生成一句话总结、按重要度排序的 3–6 条精选高光（不带时间戳）与术语解释；面板支持自由拖拽、8 向调整大小并记住尺寸、最大化与全屏使用。
+- New YouTube video AI Summary: click the top-right video button to grasp the video in 20 seconds — based on native captions, tap the sparkle capsule after captions load for a TL;DR, 3–6 highlights ranked by importance and key terms; the panel adapts to wide screens, drags freely, resizes in 8 directions with remembered size, maximizes / goes fullscreen and copies everything in one click. / 新增 YouTube 视频 AI 总结功能：点击视频右上角按钮，20 秒看懂视频内容——基于原生字幕，待字幕加载完成后点击星辉胶囊即可获得一句话总结、按重要度排序的 3–6 条高光与术语解释；面板宽屏自适应、可自由拖拽、8 向调整大小并记住尺寸，支持最大化 / 全屏和一键复制。
+- 11 interface languages: Simplified Chinese, Traditional Chinese, English, Japanese, Korean, Spanish, French, German, Portuguese (Brazil), Russian and Arabic — with RTL (right-to-left) layout for Arabic and unified interface copy. / 界面语言扩充至 11 种：简体中文、繁體中文、English、日本語、한국어、Español、Français、Deutsch、Português (Brasil)、Русский、العربية，阿拉伯语支持从右到左（RTL）布局，全界面文案统一国际化。
 - Settings live previews: selection explanations support a collapsible live preview (Esc to close) that reflects detail level, heading color, trigger mode, kana ruby and model; the translation preview stays live and updates with the selected style. / 设置页实时预览：划词解释支持折叠 / 展开的实时预览（Esc 收起），随详细程度、标题颜色、触发方式、假名标注与模型切换即时更新；翻译预览按所选风格常驻实时更新。
 - YouTube bilingual subtitles add "Merge sentences" (on by default for styled modes such as Idiomatic) and progressive highlighting of the source cues during playback; plain-text export now collapses duplicate sentences. / YouTube 双语字幕新增「合并整句翻译」（地道中文等风格默认开启），并支持按播放进度逐段高亮原文短句；导出纯文本会自动折叠重复句子。
 
 ### Changed / 改进
 
+- Cleaner UI: removed the pixel-size badge while selecting a screenshot, and the right-click menu now shows only Screenshot Recognition. / 界面精简：移除截图框选时的像素尺寸角标，右键菜单精简为「截图识别」一项。
 - Video subtitle style default: when output language is Simplified Chinese and no style was manually picked, YouTube and X video subtitles now default to "Idiomatic Chinese" (matching web page translation); other languages keep "Standard" and manual choices stay saved. / 视频字幕默认风格调整：输出语言为简体中文且未手动选择风格时，YouTube 与 X 视频字幕默认使用「地道中文」（与网页翻译一致）；其他语言仍默认「标准直译」，手动选择保持不变。
 
 ### Fixed / 修复
 
+- Fixed YouTube native caption parsing failures and retry deadlocks: captions are captured reliably from page start and reloaded in a controlled way when needed; a redacted diagnostic log can be copied when loading still fails. / 修复 YouTube 原生字幕解析失败与重试死锁：页面启动阶段稳定捕获原生字幕并在需要时受控重载，加载异常时可复制脱敏诊断日志辅助排查。
 - YouTube bilingual subtitle translation is more stable: abnormal translations are split and retried automatically, and long videos use tighter styled chunks with read-only prior context to reduce drift. / YouTube 双语字幕翻译更稳定：译文异常时自动拆分并重试，长视频分块更紧凑并携带前文只读参考，降低长视频译文漂移。
 
 ## [v0.25.2] - 2026-12-26

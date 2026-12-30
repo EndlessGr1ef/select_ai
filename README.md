@@ -39,13 +39,15 @@
 - **Context-aware explanation, not mechanical translation.** Select a phrase, heading, code snippet, or sentence. Select AI reads the nearby page content, identifies the scene, and explains what it means in that passage with a matching structure. Explained text keeps a mark — click it to reopen the answer without waiting for the model again.
 - **Restrained and ready out of the box.** Built-in free AI works after install with no signup or API key; bring your own provider if you prefer. v0.24.0 rebuilt the settings page so model access, language, selection, and voice settings live in one clean place.
 - **One extension across reading scenarios.** Selection explanations, full-page Bilingual / Replace translation (v0.24.0 also covers YouTube comment bodies), YouTube bilingual subtitles, Japanese kana ruby, and image / screenshot understanding all happen on the page you are already reading.
-- **A fuller set of output languages.** 11 output languages in total. v0.24.0 adds Spanish, French, German, Portuguese (Brazil), Russian, and Arabic, with a grouped picker that separates interface-linked languages from output-only languages.
+- **A fuller set of languages.** Both the interface and output support 11 languages: Simplified Chinese, Traditional Chinese, English, Japanese, Korean, Spanish, French, German, Portuguese (Brazil), Russian and Arabic (RTL for the interface).
 
 ## New in v0.25.3
 
-- **AI Summary for YouTube & X videos**: tap the sparkle capsule in the player for a TL;DR, 3–6 highlights ranked by importance and key terms — draggable, resizable, maximizable, and available in fullscreen.
-- **Settings live previews**: selection explanations support a collapsible live preview; the translation preview stays live and updates with the selected style.
-- **Subtitle upgrades**: YouTube/X subtitles default to Idiomatic Chinese for Simplified Chinese output; YouTube adds Merge sentences, progressive source highlighting and tidier plain-text export.
+- **New YouTube video AI Summary: click the top-right video button to grasp the video in 20 seconds** — built on the video's native captions. Once native captions finish loading, tap the sparkle capsule for a TL;DR, 3–6 highlights ranked by importance and key terms. The panel adapts to wide screens, drags freely, resizes and remembers its size, maximizes / goes fullscreen, and copies everything in one click.
+- **11 interface languages**: Simplified Chinese, Traditional Chinese, English, Japanese, Korean, Spanish, French, German, Portuguese (Brazil), Russian and Arabic — with right-to-left (RTL) layout for Arabic and unified interface copy.
+- **YouTube native captions fixed**: resolves native caption parsing failures and retry deadlocks so subtitles load reliably.
+- **Cleaner UI**: the screenshot selection no longer shows a pixel-size badge, and the right-click menu is slimmed to a single Screenshot Recognition item.
+- **Settings live previews & subtitle upgrades**: collapsible live selection/translation previews; YouTube/X subtitles default to Idiomatic Chinese for Simplified Chinese output; YouTube adds Merge sentences, progressive source highlighting and tidier plain-text export.
 
 ## New in v0.25.0
 
@@ -138,11 +140,9 @@
 
 ## Languages
 
-**Interface-linked languages (5)**: Simplified Chinese, Traditional Chinese, English, Japanese, Korean
+**Interface languages (11)**: Simplified Chinese, Traditional Chinese, English, Japanese, Korean, Spanish, French, German, Portuguese (Brazil), Russian, Arabic (RTL)
 
-**Output-only languages (6, new in v0.24.0)**: Spanish, French, German, Portuguese (Brazil), Russian, Arabic
-
-Output languages use a grouped picker in settings. Choosing an output-only language leaves the interface language unchanged.
+**Output languages (11)**: the same 11 languages, selected in settings. The interface follows your browser language by default and can be changed manually; Arabic interface pages use right-to-left (RTL) layout.
 
 ## Install & Honest Boundaries
 
