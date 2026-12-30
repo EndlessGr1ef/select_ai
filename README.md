@@ -1,6 +1,6 @@
 <h1 align="center">
-  <img src="./logo.svg" width="40" height="40" alt="Jieyu logo" />
-  Jieyu (解语)
+  <img src="./logo.svg" width="40" height="40" alt="Select AI logo" />
+  Select AI (解语)
 </h1>
 
 <p align="center">
@@ -13,7 +13,7 @@
   <a href="https://microsoftedge.microsoft.com/addons/detail/select-ai-explain-tra/ihmkejknobkglabjodamfigdhafohcde"><img src="https://img.shields.io/badge/Edge-Add--ons-1a1718?style=flat-square&logo=microsoftedge&logoColor=white" alt="Edge Add-ons" /></a>
   <a href="https://addons.mozilla.org/en-US/firefox/addon/select-ai-explain-translate/"><img src="https://img.shields.io/badge/Firefox-Add--ons-1a1718?style=flat-square&logo=firefox&logoColor=white" alt="Firefox Add-ons" /></a>
   <a href="https://select-ai.cn"><img src="https://img.shields.io/badge/Website-select--ai.cn-1a1718?style=flat-square&logo=google-chrome&logoColor=white" alt="Website select-ai.cn" /></a>
-  <a href="./CHANGELOG.md"><img src="https://img.shields.io/badge/version-v0.25.0-db2777?style=flat-square" alt="Version v0.25.0" /></a>
+  <a href="./CHANGELOG.md"><img src="https://img.shields.io/badge/version-v0.25.3-db2777?style=flat-square" alt="Version v0.25.3" /></a>
 </p>
 
 <p align="center">
@@ -27,19 +27,25 @@
 </p>
 
 <p align="center">
-  <img src="./assets/demo/selection-explain.webp" alt="Jieyu selection explanation with structured context-aware sections" width="100%" />
+  <img src="./assets/demo/selection-explain.webp" alt="Select AI selection explanation with structured context-aware sections" width="100%" />
 </p>
 
 <p align="center">
   <sub>Selection explanation: reads the surrounding context first, then explains the selected text in sections that fit the scene. Explained text keeps a mark you can click to reopen the answer.</sub>
 </p>
 
-## Why Jieyu
+## Why Select AI
 
-- **Context-aware explanation, not mechanical translation.** Select a phrase, heading, code snippet, or sentence. Jieyu reads the nearby page content, identifies the scene, and explains what it means in that passage with a matching structure. Explained text keeps a mark — click it to reopen the answer without waiting for the model again.
+- **Context-aware explanation, not mechanical translation.** Select a phrase, heading, code snippet, or sentence. Select AI reads the nearby page content, identifies the scene, and explains what it means in that passage with a matching structure. Explained text keeps a mark — click it to reopen the answer without waiting for the model again.
 - **Restrained and ready out of the box.** Built-in free AI works after install with no signup or API key; bring your own provider if you prefer. v0.24.0 rebuilt the settings page so model access, language, selection, and voice settings live in one clean place.
 - **One extension across reading scenarios.** Selection explanations, full-page Bilingual / Replace translation (v0.24.0 also covers YouTube comment bodies), YouTube bilingual subtitles, Japanese kana ruby, and image / screenshot understanding all happen on the page you are already reading.
 - **A fuller set of output languages.** 11 output languages in total. v0.24.0 adds Spanish, French, German, Portuguese (Brazil), Russian, and Arabic, with a grouped picker that separates interface-linked languages from output-only languages.
+
+## New in v0.25.3
+
+- **AI Summary for YouTube & X videos**: tap the sparkle capsule in the player for a TL;DR, 3–6 highlights ranked by importance and key terms — draggable, resizable, maximizable, and available in fullscreen.
+- **Settings live previews**: selection explanations support a collapsible live preview; the translation preview stays live and updates with the selected style.
+- **Subtitle upgrades**: YouTube/X subtitles default to Idiomatic Chinese for Simplified Chinese output; YouTube adds Merge sentences, progressive source highlighting and tidier plain-text export.
 
 ## New in v0.25.0
 
@@ -110,11 +116,11 @@
   <sub>The rebuilt v0.24.0 settings page: model access, language, selection, and voice settings in one place. Built-in free AI needs no key; switch to your own provider whenever you like.</sub>
 </p>
 
-**Built-in free AI** (Jieyu, ready out of the box)
+**Built-in free AI** (Select AI, ready out of the box)
 
 | Provider | Default model | Other selectable models |
 |:--|:--|:--|
-| Jieyu | DeepSeek V4.1 Flash | DeepSeek V4.1 Flash (Pro) (Pro-only; thinking off by default) |
+| Select AI | DeepSeek V4.1 Flash | DeepSeek V4.1 Flash (Pro) (Pro-only; thinking off by default) |
 
 **Bring your own API key** (providers below; the settings page has the full list)
 
@@ -152,7 +158,7 @@ Output languages use a grouped picker in settings. Choosing an output-only langu
 - When the caption source language already matches the output language, the native subtitles are kept and not translated again.
 - Local PDF / EPUB document translation is not supported.
 - Built-in free AI has a daily limit. You can also add your own API key and pay the provider you choose. With your own key, requests go directly to that provider and the key stays in local browser storage.
-- With built-in free AI, selected text is processed through Jieyu's backend. See the [Privacy Policy](./PRIVACY_POLICY.md) for details.
+- With built-in free AI, selected text is processed through Select AI's backend. See the [Privacy Policy](./PRIVACY_POLICY.md) for details.
 
 ### More capabilities
 
@@ -164,7 +170,7 @@ Input-box translation (select text in an input, Confluence, or Slack / Teams web
 - Features: [select-ai.cn/features](https://select-ai.cn/features)
 - Guide: [select-ai.cn/help](https://select-ai.cn/help)
 - Changelog: [CHANGELOG.md](./CHANGELOG.md) · [select-ai.cn/changelog](https://select-ai.cn/changelog)
-- Articles: [Immersive Translate vs. Jieyu: full-page translation and context-aware AI explanations compared](https://select-ai.cn/articles/immersive-translate-vs-ai-context-explanation) · [AI translation extensions vs. Google Translate: why a pure-AI approach](https://select-ai.cn/articles/why-llm-for-translation) · [Read while you understand](https://select-ai.cn/articles/about)
+- Articles: [Immersive Translate vs. Select AI: full-page translation and context-aware AI explanations compared](https://select-ai.cn/articles/immersive-translate-vs-ai-context-explanation) · [AI translation extensions vs. Google Translate: why a pure-AI approach](https://select-ai.cn/articles/why-llm-for-translation) · [Read while you understand](https://select-ai.cn/articles/about)
 - Feedback: [GitHub Issues](https://github.com/EndlessGr1ef/select_ai/issues)
 - Demo video: [Bilibili](https://www.bilibili.com/video/BV1hcM26qEr2/)
 
@@ -176,11 +182,11 @@ Input-box translation (select text in an input, Confluence, or Slack / Teams web
 <table align="center">
   <tr>
     <td align="center" valign="bottom">
-      <img src="./assets/wechat-group-code.png" alt="Jieyu WeChat community group QR code" height="180" /><br/>
+      <img src="./assets/wechat-group-code.png" alt="Select AI WeChat community group QR code" height="180" /><br/>
       <sub>WeChat group</sub>
     </td>
     <td align="center" valign="bottom">
-      <img src="./assets/xiaohongshu-group-code.png" alt="Jieyu Xiaohongshu community group QR code" height="180" /><br/>
+      <img src="./assets/xiaohongshu-group-code.png" alt="Select AI Xiaohongshu community group QR code" height="180" /><br/>
       <sub>Xiaohongshu group</sub>
     </td>
     <td align="center" valign="bottom">
@@ -200,5 +206,5 @@ Input-box translation (select text in an input, Confluence, or Slack / Teams web
 
 <p align="center">
   Built and maintained by <a href="https://github.com/EndlessGr1ef">EndlessGr1ef</a>.<br/>
-  If Jieyu saved you a tab switch, a star is appreciated.
+  If Select AI saved you a tab switch, a star is appreciated.
 </p>

@@ -4,6 +4,22 @@ Notable user-facing changes to Select AI are recorded here. For installation pac
 
 这里记录解语面向用户的重要更新。安装包与完整发布说明请前往 [GitHub Releases](https://github.com/EndlessGr1ef/select_ai/releases) 查看。
 
+## [v0.25.3] - 2026-12-30
+
+### Added / 新增
+
+- AI Summary for YouTube and X videos: tap the sparkle capsule at the top-right of the player for a one-sentence TL;DR, 3–6 highlights ranked by importance (no timestamps) and key terms; the panel can be dragged anywhere, resized in 8 directions with remembered size, maximized and used in fullscreen. / YouTube 与 X 视频新增「AI 总结」：点击播放器右上角的星辉胶囊，即可生成一句话总结、按重要度排序的 3–6 条精选高光（不带时间戳）与术语解释；面板支持自由拖拽、8 向调整大小并记住尺寸、最大化与全屏使用。
+- Settings live previews: selection explanations support a collapsible live preview (Esc to close) that reflects detail level, heading color, trigger mode, kana ruby and model; the translation preview stays live and updates with the selected style. / 设置页实时预览：划词解释支持折叠 / 展开的实时预览（Esc 收起），随详细程度、标题颜色、触发方式、假名标注与模型切换即时更新；翻译预览按所选风格常驻实时更新。
+- YouTube bilingual subtitles add "Merge sentences" (on by default for styled modes such as Idiomatic) and progressive highlighting of the source cues during playback; plain-text export now collapses duplicate sentences. / YouTube 双语字幕新增「合并整句翻译」（地道中文等风格默认开启），并支持按播放进度逐段高亮原文短句；导出纯文本会自动折叠重复句子。
+
+### Changed / 改进
+
+- Video subtitle style default: when output language is Simplified Chinese and no style was manually picked, YouTube and X video subtitles now default to "Idiomatic Chinese" (matching web page translation); other languages keep "Standard" and manual choices stay saved. / 视频字幕默认风格调整：输出语言为简体中文且未手动选择风格时，YouTube 与 X 视频字幕默认使用「地道中文」（与网页翻译一致）；其他语言仍默认「标准直译」，手动选择保持不变。
+
+### Fixed / 修复
+
+- YouTube bilingual subtitle translation is more stable: abnormal translations are split and retried automatically, and long videos use tighter styled chunks with read-only prior context to reduce drift. / YouTube 双语字幕翻译更稳定：译文异常时自动拆分并重试，长视频分块更紧凑并携带前文只读参考，降低长视频译文漂移。
+
 ## [v0.25.2] - 2026-12-26
 
 ### Added / 新增

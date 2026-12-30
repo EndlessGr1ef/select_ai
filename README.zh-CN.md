@@ -13,7 +13,7 @@
   <a href="https://microsoftedge.microsoft.com/addons/detail/select-ai-explain-tra/ihmkejknobkglabjodamfigdhafohcde"><img src="https://img.shields.io/badge/Edge-Add--ons-1a1718?style=flat-square&logo=microsoftedge&logoColor=white" alt="Edge Add-ons" /></a>
   <a href="https://addons.mozilla.org/en-US/firefox/addon/select-ai-explain-translate/"><img src="https://img.shields.io/badge/Firefox-Add--ons-1a1718?style=flat-square&logo=firefox&logoColor=white" alt="Firefox Add-ons" /></a>
   <a href="https://select-ai.cn"><img src="https://img.shields.io/badge/Website-select--ai.cn-1a1718?style=flat-square&logo=google-chrome&logoColor=white" alt="官网 select-ai.cn" /></a>
-  <a href="./CHANGELOG.md"><img src="https://img.shields.io/badge/version-v0.25.0-db2777?style=flat-square" alt="Version v0.25.0" /></a>
+  <a href="./CHANGELOG.md"><img src="https://img.shields.io/badge/version-v0.25.3-db2777?style=flat-square" alt="Version v0.25.3" /></a>
 </p>
 
 <p align="center">
@@ -40,6 +40,12 @@
 - **克制、开箱即用。** 内置免费 AI，安装后无需注册或配置 API Key；也可以接入自己的模型服务。v0.24.0 全面改版设置页，模型、语言、划词与朗读设置集中在一处，界面简洁不冗余。
 - **全场景覆盖。** 网页划词、整页对照 / 替换翻译（v0.24.0 起覆盖 YouTube 评论区正文）、YouTube 双语字幕、日语假名标注、图片与截图识别，都在当前页面完成。
 - **语言覆盖更完整。** 输出语言共 11 种；v0.24.0 新增西班牙语、法语、德语、葡萄牙语（巴西）、俄语、阿拉伯语，并按「界面联动 / 仅输出」分组选择。
+
+## v0.25.3 新功能
+
+- **YouTube / X 视频「AI 总结」**：点击播放器右上角的星辉胶囊，一键获取一句话总结、按重要度排序的 3–6 条精选高光与术语解释；面板支持自由拖拽、8 向调整大小并记住尺寸、最大化与全屏使用。
+- **设置页实时预览**：划词解释支持折叠 / 展开的实时预览，翻译预览按所选风格常驻实时更新。
+- **字幕升级**：简体中文输出时 YouTube / X 字幕默认「地道中文」；YouTube 新增合并整句与逐段高亮原文短句，导出的纯文本更干净。
 
 ## 新功能实拍
 
