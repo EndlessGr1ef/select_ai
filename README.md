@@ -13,7 +13,7 @@
   <a href="https://microsoftedge.microsoft.com/addons/detail/select-ai-explain-tra/ihmkejknobkglabjodamfigdhafohcde"><img src="https://img.shields.io/badge/Edge-Add--ons-1a1718?style=flat-square&logo=microsoftedge&logoColor=white" alt="Edge Add-ons" /></a>
   <a href="https://addons.mozilla.org/en-US/firefox/addon/select-ai-explain-translate/"><img src="https://img.shields.io/badge/Firefox-Add--ons-1a1718?style=flat-square&logo=firefox&logoColor=white" alt="Firefox Add-ons" /></a>
   <a href="https://select-ai.cn"><img src="https://img.shields.io/badge/Website-select--ai.cn-1a1718?style=flat-square&logo=google-chrome&logoColor=white" alt="Website select-ai.cn" /></a>
-  <a href="./CHANGELOG.md"><img src="https://img.shields.io/badge/version-v0.25.3-db2777?style=flat-square" alt="Version v0.25.3" /></a>
+  <a href="./CHANGELOG.md"><img src="https://img.shields.io/badge/version-v0.25.4-db2777?style=flat-square" alt="Version v0.25.4" /></a>
 </p>
 
 <p align="center">
@@ -40,6 +40,13 @@
 - **Restrained and ready out of the box.** Built-in free AI works after install with no signup or API key; bring your own provider if you prefer. v0.24.0 rebuilt the settings page so model access, language, selection, and voice settings live in one clean place.
 - **One extension across reading scenarios.** Selection explanations, full-page Bilingual / Replace translation (v0.24.0 also covers YouTube comment bodies), YouTube bilingual subtitles, Japanese kana ruby, and image / screenshot understanding all happen on the page you are already reading.
 - **A fuller set of languages.** Both the interface and output support 11 languages: Simplified Chinese, Traditional Chinese, English, Japanese, Korean, Spanish, French, German, Portuguese (Brazil), Russian and Arabic (RTL for the interface).
+
+## New in v0.25.4
+
+- **Bilibili video AI Summary**: on Bilibili video pages, once the video's native captions load, an AI Summary capsule appears at the player's top right — one click gives a TL;DR, importance-ranked highlights and key terms, and it hides automatically when no captions are available.
+- **Follow-up selection inside panels**: select unfamiliar text inside the AI Summary panel or an image recognition result to ask a follow-up explanation; closing the follow-up returns to the original panel unchanged.
+- **Fullscreen & streaming polish**: overlays stay visible across fullscreen transitions and new selection dots pause while an answer is generating.
+- **Kimi adds kimi-k3.2-flash**: 1M context, usable for both chat and image recognition; kimi-k3.1-pro remains the default.
 
 ## New in v0.25.3
 
@@ -134,7 +141,7 @@
 | MiniMax | MiniMax M3.1-Flash | MiniMax M4-Highspeed, MiniMax M4, MiniMax M3 |
 | Gemini | Gemini Helium | Gemini 4 Carbon, Gemini 4 Neon, Gemini 4 Hydrogen, Gemini 3.8 Flash, Gemini 3.6 Flash, and more |
 | Z.ai | GLM-5.3-Flash | GLM-5.4, GLM-5.3, GLM-5.2, GLM-5.1, GLM-5, GLM-4.7-Flash |
-| Kimi | Kimi K3.1 Pro | Kimi K3.1 Pro Highspeed, Kimi K3 |
+| Kimi | Kimi K3.1 Pro | Kimi K3.1 Pro Highspeed, Kimi K3.2 Flash, Kimi K3 |
 | MiMo | MiMo V2.6 Flash | MiMo V2.6 Pro Ultraspeed, MiMo V2.6 Pro |
 | Custom | User-defined | OpenAI / Anthropic-compatible endpoints |
 
@@ -155,6 +162,7 @@
 ### Honest boundaries
 
 - **Video bilingual subtitles only reuse a video's existing caption track** (author-uploaded or platform-generated). There is no speech recognition or transcription; videos without a usable caption track do not get generated subtitles.
+- **Bilibili AI Summary only supports regular Bilibili video pages with native captions**; no AI Summary entry is shown when no captions are available.
 - When the caption source language already matches the output language, the native subtitles are kept and not translated again.
 - Local PDF / EPUB document translation is not supported.
 - Built-in free AI has a daily limit. You can also add your own API key and pay the provider you choose. With your own key, requests go directly to that provider and the key stays in local browser storage.

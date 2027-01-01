@@ -13,7 +13,7 @@
   <a href="https://microsoftedge.microsoft.com/addons/detail/select-ai-explain-tra/ihmkejknobkglabjodamfigdhafohcde"><img src="https://img.shields.io/badge/Edge-Add--ons-1a1718?style=flat-square&logo=microsoftedge&logoColor=white" alt="Edge Add-ons" /></a>
   <a href="https://addons.mozilla.org/en-US/firefox/addon/select-ai-explain-translate/"><img src="https://img.shields.io/badge/Firefox-Add--ons-1a1718?style=flat-square&logo=firefox&logoColor=white" alt="Firefox Add-ons" /></a>
   <a href="https://select-ai.cn"><img src="https://img.shields.io/badge/Website-select--ai.cn-1a1718?style=flat-square&logo=google-chrome&logoColor=white" alt="官网 select-ai.cn" /></a>
-  <a href="./CHANGELOG.md"><img src="https://img.shields.io/badge/version-v0.25.3-db2777?style=flat-square" alt="Version v0.25.3" /></a>
+  <a href="./CHANGELOG.md"><img src="https://img.shields.io/badge/version-v0.25.4-db2777?style=flat-square" alt="Version v0.25.4" /></a>
 </p>
 
 <p align="center">
@@ -40,6 +40,13 @@
 - **克制、开箱即用。** 内置免费 AI，安装后无需注册或配置 API Key；也可以接入自己的模型服务。v0.24.0 全面改版设置页，模型、语言、划词与朗读设置集中在一处，界面简洁不冗余。
 - **全场景覆盖。** 网页划词、整页对照 / 替换翻译（v0.24.0 起覆盖 YouTube 评论区正文）、YouTube 双语字幕、日语假名标注、图片与截图识别，都在当前页面完成。
 - **语言覆盖更完整。** 界面与输出均支持 11 种语言：简体中文、繁體中文、English、日本語、한국어、Español、Français、Deutsch、Português (Brasil)、Русский、العربية（界面支持 RTL 从右到左）。
+
+## v0.25.4 新功能
+
+- **B 站视频 AI 总结**：在 B 站普通视频页识别视频原生字幕后，播放器右上角会出现「AI 总结」胶囊，点一下即可生成一句话总结、按重要度排序的精选高光与术语解释；没有可用字幕时自动隐藏。
+- **面板内二次划词追问**：在 AI 总结面板和图片识别结果中选中不理解的词句，即可继续追问解释；关闭追问后原结果保持不变。
+- **全屏与流式体验优化**：视频全屏切换时扩展浮层保持可见；生成回答期间不再弹出新的划词圆点。
+- **Kimi 新增 kimi-k3.2-flash**：支持 1M 上下文，对话与 AI 识图都能用；默认模型仍为 kimi-k3.1-pro。
 
 ## v0.25.3 新功能
 
@@ -134,7 +141,7 @@
 | MiniMax | MiniMax M3.1-Flash | MiniMax M4-Highspeed、MiniMax M4、MiniMax M3 |
 | Gemini | Gemini Helium | Gemini 4 Carbon、Gemini 4 Neon、Gemini 4 Hydrogen、Gemini 3.8 Flash、Gemini 3.6 Flash 等 |
 | 智谱 AI | GLM-5.3-Flash | GLM-5.4、GLM-5.3、GLM-5.2、GLM-5.1、GLM-5、GLM-4.7-Flash |
-| Kimi | Kimi K3.1 Pro | Kimi K3.1 Pro Highspeed、Kimi K3 |
+| Kimi | Kimi K3.1 Pro | Kimi K3.1 Pro Highspeed、Kimi K3.2 Flash、Kimi K3 |
 | MiMo | MiMo V2.6 Flash | MiMo V2.6 Pro Ultraspeed、MiMo V2.6 Pro |
 | 自定义 | 用户自定义 | OpenAI / Anthropic 兼容接口 |
 
@@ -155,6 +162,7 @@
 ### 诚实边界
 
 - **视频双语字幕只复用视频已有字幕轨**（作者上传或平台自动字幕），不做语音识别转写；没有可用字幕轨的视频不会生成字幕。
+- **B 站 AI 总结只支持 B 站普通视频页且需要视频自带原生字幕**；没有可用字幕时不会显示 AI 总结入口。
 - 当字幕源语言与输出语言一致时，保留原生字幕，不再重复翻译。
 - 不提供本地 PDF / EPUB 文档翻译。
 - 内置免费 AI 有每日额度；也可以添加自己的 API Key，按所选服务商计费。使用自有 Key 时，请求直连所选提供商，API Key 仅保存在浏览器本地。

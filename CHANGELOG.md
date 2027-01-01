@@ -4,6 +4,22 @@ Notable user-facing changes to Select AI are recorded here. For installation pac
 
 这里记录解语面向用户的重要更新。安装包与完整发布说明请前往 [GitHub Releases](https://github.com/EndlessGr1ef/select_ai/releases) 查看。
 
+## [v0.25.4] - 2026-12-31
+
+### Added / 新增
+
+- Bilibili video AI Summary: on Bilibili video pages, once the video's native captions load, an AI Summary capsule appears at the player's top right; one click gives a TL;DR, importance-ranked highlights and key terms, and it hides automatically when no captions are available. / B 站视频 AI 总结：在 B 站普通视频页识别视频原生字幕后，播放器右上角会出现「AI 总结」胶囊，点一下即可生成一句话总结、按重要度排序的精选高光与术语解释；没有可用字幕时自动隐藏。
+- Follow-up selection inside panels: select unfamiliar text inside the AI Summary panel or an image recognition result to ask a follow-up explanation; closing the follow-up returns to the original result unchanged. / 面板内二次划词追问：在 AI 总结面板和图片识别结果中选中不理解的词句即可继续追问解释；关闭追问后原结果保持不变。
+- Kimi adds `kimi-k3.2-flash`: 1M context, usable for both chat and image recognition; `kimi-k3.1-pro` remains the default. / Kimi 模型新增 `kimi-k3.2-flash`：支持 1M 上下文，对话与 AI 识图均可使用；默认模型仍为 `kimi-k3.1-pro`。
+
+### Changed / 改进
+
+- Fullscreen and input polish: extension overlays stay visible across fullscreen transitions, and input-box translation no longer mistakes the video summary / image result panel for an input. / 全屏体验优化：视频全屏切换时扩展浮层保持可见；输入框划词翻译不会把视频总结 / 图片结果面板误判为输入框。
+
+### Fixed / 修复
+
+- No new selection dots appear while an answer is generating, and follow-up selection is not triggered before the AI Summary panel finishes loading. / 生成回答期间不再弹出新的划词圆点，避免流式输出中被误触打断；AI 总结面板尚未加载完成时也不会触发二次划词。
+
 ## [v0.25.3] - 2026-12-30
 
 ### Added / 新增
