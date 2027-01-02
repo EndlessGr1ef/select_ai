@@ -13,7 +13,7 @@
   <a href="https://microsoftedge.microsoft.com/addons/detail/select-ai-explain-tra/ihmkejknobkglabjodamfigdhafohcde"><img src="https://img.shields.io/badge/Edge-Add--ons-1a1718?style=flat-square&logo=microsoftedge&logoColor=white" alt="Edge Add-ons" /></a>
   <a href="https://addons.mozilla.org/en-US/firefox/addon/select-ai-explain-translate/"><img src="https://img.shields.io/badge/Firefox-Add--ons-1a1718?style=flat-square&logo=firefox&logoColor=white" alt="Firefox Add-ons" /></a>
   <a href="https://select-ai.cn"><img src="https://img.shields.io/badge/Website-select--ai.cn-1a1718?style=flat-square&logo=google-chrome&logoColor=white" alt="Website select-ai.cn" /></a>
-  <a href="./CHANGELOG.md"><img src="https://img.shields.io/badge/version-v0.25.4-db2777?style=flat-square" alt="Version v0.25.4" /></a>
+  <a href="./CHANGELOG.md"><img src="https://img.shields.io/badge/version-v1.0.0-db2777?style=flat-square" alt="Version v1.0.0" /></a>
 </p>
 
 <p align="center">
@@ -40,6 +40,12 @@
 - **Restrained and ready out of the box.** Built-in free AI works after install with no signup or API key; bring your own provider if you prefer. v0.24.0 rebuilt the settings page so model access, language, selection, and voice settings live in one clean place.
 - **One extension across reading scenarios.** Selection explanations, full-page Bilingual / Replace translation (v0.24.0 also covers YouTube comment bodies), YouTube bilingual subtitles, Japanese kana ruby, and image / screenshot understanding all happen on the page you are already reading.
 - **A fuller set of languages.** Both the interface and output support 11 languages: Simplified Chinese, Traditional Chinese, English, Japanese, Korean, Spanish, French, German, Portuguese (Brazil), Russian and Arabic (RTL for the interface).
+
+## New in v1.0.0
+
+- **Steadier subtitle export**: exports reuse translations cached during playback, and toggling Merge sentences resets the export state cleanly.
+- **Settings layout and accessibility refresh**: consistent column width and headings, tidier narrow-screen and RTL wrapping, inline save status with retry, keyboard model reordering, and more accurate speaking-rate validation.
+- **Lighter subtitle failure prompts**: a compact bottom-right status pill auto-hides after about 3 seconds, and the diagnostic-log copy button is removed.
 
 ## New in v0.25.4
 

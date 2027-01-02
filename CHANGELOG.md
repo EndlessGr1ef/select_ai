@@ -4,6 +4,17 @@ Notable user-facing changes to Select AI are recorded here. For installation pac
 
 这里记录解语面向用户的重要更新。安装包与完整发布说明请前往 [GitHub Releases](https://github.com/EndlessGr1ef/select_ai/releases) 查看。
 
+## [v1.0.0] - 2027-01-02
+
+### Changed / 改进
+
+- Steadier subtitle export: exports reuse translations cached during playback, and toggling Merge sentences resets the export state cleanly. / 字幕导出更稳更快：导出复用播放时的译文缓存，切换「合并整句翻译」时自动重置导出状态。
+- Settings layout and accessibility refresh: consistent column width and headings, tidier narrow-screen and RTL wrapping, inline save status with retry, keyboard model reordering, and more accurate speaking-rate validation. / 设置页排版与无障碍焕新：统一栏宽与标题层级、改善窄屏与 RTL 换行、卡片内保存状态与失败重试、模型键盘重排、语速校验更准确。
+
+### Fixed / 修复
+
+- Lighter subtitle failure prompts: a compact bottom-right pill auto-hides after about 3 seconds, and the diagnostic-log copy button is removed. / 字幕加载失败提示更轻量：右下角紧凑状态胶囊约 3 秒后自动收起，移除「复制诊断日志」按钮。
+
 ## [v0.25.4] - 2026-12-31
 
 ### Added / 新增
